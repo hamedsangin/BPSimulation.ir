@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آرکلیما (BPSimulation.ir) — شبیه‌سازی عملکرد ساختمان، BIM و معماری اقلیمی</title>
+  <meta name="description" content="استودیو تخصصی شبیه‌سازی عملکرد ساختمان (BPS)، مدل‌سازی اطلاعات ساختمان (BIM)، ارزیابی چرخه حیات (LCA) و معماری اقلیمی با بنیان‌گذاری حامد سنگین و کیانا حقیقت‌نژاد چوبری. مشاوره پروژه، آموزش تخصصی، پلاگین‌های گرس‌هاپر و فایل‌های آب‌وهوایی EPW ایران.">
+  <meta name="keywords" content="شبیه‌سازی عملکرد ساختمان, شبیه‌سازی انرژی ساختمان, فایل آب و هوایی EPW ایران, ITMY, آموزش Ladybug Honeybee, آموزش EnergyPlus, مدل‌سازی اطلاعات ساختمان BIM, ارزیابی چرخه حیات LCA, معماری اقلیمی, حامد سنگین, کیانا حقیقت نژاد چوبری, آرکلیما, BPSimulation">
+  <meta name="author" content="Hamed Sangin, Kiana Haghighatnejad Chobari">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+  <link rel="canonical" href="https://bpsimulation.ir/fa/">
+  <link rel="alternate" hreflang="en" href="https://bpsimulation.ir/">
+  <link rel="alternate" hreflang="fa" href="https://bpsimulation.ir/fa/">
+  <link rel="alternate" hreflang="it" href="https://bpsimulation.ir/it/">
+  <link rel="alternate" hreflang="x-default" href="https://bpsimulation.ir/">
+
+  <!-- Open Graph & Social Previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ARCLIMA — BPSimulation.ir">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:url" content="https://bpsimulation.ir/fa/">
+  <meta property="og:title" content="آرکلیما (BPSimulation.ir) — شبیه‌سازی عملکرد ساختمان، BIM و معماری اقلیمی">
+  <meta property="og:description" content="استودیو تخصصی شبیه‌سازی عملکرد ساختمان (BPS)، مدل‌سازی اطلاعات ساختمان (BIM)، ارزیابی چرخه حیات (LCA) و معماری اقلیمی با بنیان‌گذاری حامد سنگین و کیانا حقیقت‌نژاد چوبری. مشاوره پروژه، آموزش تخصصی، پلاگین‌های گرس‌هاپر و فایل‌های آب‌وهوایی EPW ایران.">
+  <meta property="og:image" content="https://bpsimulation.ir/assets/images/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="معماری معاصر اقلیمی با لوورهای سفالی و سنگ تراورتن زیر نور طبیعی آلپ">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@HamedSangin">
+  <meta name="twitter:title" content="آرکلیما (BPSimulation.ir) — شبیه‌سازی عملکرد ساختمان، BIM و معماری اقلیمی">
+  <meta name="twitter:description" content="استودیو تخصصی شبیه‌سازی عملکرد ساختمان (BPS)، مدل‌سازی اطلاعات ساختمان (BIM)، ارزیابی چرخه حیات (LCA) و معماری اقلیمی با بنیان‌گذاری حامد سنگین و کیانا حقیقت‌نژاد چوبری. مشاوره پروژه، آموزش تخصصی، پلاگین‌های گرس‌هاپر و فایل‌های آب‌وهوایی EPW ایران.">
+  <meta name="twitter:image" content="https://bpsimulation.ir/assets/images/og-cover.jpg">
+
+  <meta name="theme-color" content="#F6F3EE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14191F" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+
+  <!-- Curated Architectural Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Prevent theme flash on first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("arclima-theme");
+        var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (dark ? "dark" : "light"));
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="../styles.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://bpsimulation.ir/#website",
+      "url": "https://bpsimulation.ir/",
+      "name": "آرکلیما (ARCLIMA — BPSimulation.ir)",
+      "inLanguage": "fa",
+      "description": "استودیو تخصصی شبیه‌سازی عملکرد ساختمان (BPS)، مدل‌سازی اطلاعات ساختمان (BIM)، ارزیابی چرخه حیات (LCA) و معماری اقلیمی با بنیان‌گذاری حامد سنگین و کیانا حقیقت‌نژاد چوبری. مشاوره پروژه، آموزش تخصصی، پلاگین‌های گرس‌هاپر و فایل‌های آب‌وهوایی EPW ایران."
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://bpsimulation.ir/#studio",
+      "name": "آرکلیما (ARCLIMA — BPSimulation.ir)",
+      "alternateName": [
+        "ARCLIMA",
+        "آرکلیما",
+        "BPSimulation.ir",
+        "BPSimulation"
+      ],
+      "url": "https://bpsimulation.ir/fa/",
+      "logo": "https://bpsimulation.ir/assets/apple-touch-icon.png",
+      "image": "https://bpsimulation.ir/assets/images/og-cover.jpg",
+      "description": "استودیو تخصصی شبیه‌سازی عملکرد ساختمان (BPS)، مدل‌سازی اطلاعات ساختمان (BIM)، ارزیابی چرخه حیات (LCA) و معماری اقلیمی با بنیان‌گذاری حامد سنگین و کیانا حقیقت‌نژاد چوبری. مشاوره پروژه، آموزش تخصصی، پلاگین‌های گرس‌هاپر و فایل‌های آب‌وهوایی EPW ایران.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bolzano",
+        "addressRegion": "Trentino-Alto Adige",
+        "addressCountry": "IT"
+      },
+      "areaServed": [
+        "Italy",
+        "Iran",
+        "European Union",
+        "Worldwide"
+      ],
+      "knowsLanguage": [
+        "en",
+        "fa",
+        "it"
+      ],
+      "founder": [
+        {
+          "@id": "https://bpsimulation.ir/#hamed-sangin"
+        },
+        {
+          "@id": "https://bpsimulation.ir/#kiana-haghighatnejad"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "علم دقیق ساختمان، در خدمت معماری قابل ساخت.",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "شبیه‌سازی عملکرد ساختمان (BPS)",
+              "description": "مدل‌سازی کمی مصرف انرژی، نور روز، خیرگی، آسایش حرارتی، تهویه طبیعی و آکوستیک فضایی در اقلیم‌های گرم‌وخُشک، معتدل و کوهستانی."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "طراحی معماری، BIM و هماهنگی سازه‌ای",
+              "description": "طراحی معماری و پیاده‌سازی یکپارچه BIM با تلفیق هندسه پارامتریک، هماهنگی دقیق معماری و سازه، و مدیریت محیط داده مشترک (CDE)."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "ارزیابی چرخه حیات (LCA)، خورشیدی و اقلیم شهری",
+              "description": "راهکارهای کربن‌زدایی شامل ارزیابی کربن نهفته و بهره‌برداری، فتوولتائیک یکپارچه با ساختمان (BIPV)، مواد تغییرفازدهنده (PCM) و راه‌حل‌های مبتنی بر طبیعت (NbS)."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "آموزش، کارگاه‌های تخصصی و مشاوره پژوهشی",
+              "description": "آموزش کاربردی برای دفاتر معماری، شرکت‌های مهندسی، دانشگاه‌ها و پژوهشگران — تبدیل ابزارهای پیچیده شبیه‌سازی به یک فرآیند شفاف و تکرارپذیر."
+            }
+          }
+        ]
+      },
+      "sameAs": [
+        "https://github.com/hamedsangin",
+        "https://www.food4rhino.com/en/app/bpsimulation-weather-file-tools",
+        "https://www.food4rhino.com/en/app/chameleonpcm",
+        "https://www.instagram.com/hamed.sangin/",
+        "https://t.me/sir_architect"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://bpsimulation.ir/#hamed-sangin",
+      "name": "Hamed Sangin",
+      "alternateName": "حامد سنگین",
+      "jobTitle": "Co-Founder, Building Performance Simulation & Urban Climate Researcher",
+      "url": "https://hamedsangin.cv/",
+      "worksFor": {
+        "@id": "https://bpsimulation.ir/#studio"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Politecnico di Torino"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Pisa"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Tehran University of Art"
+        }
+      ],
+      "sameAs": [
+        "https://hamedsangin.cv/",
+        "https://scholar.google.com/citations?user=AbOPpfAAAAAJ&hl=en",
+        "https://orcid.org/0000-0002-1446-2500",
+        "https://www.researchgate.net/profile/Hamed-Sangin",
+        "https://www.linkedin.com/in/hamedsangin",
+        "https://github.com/hamedsangin"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://bpsimulation.ir/#kiana-haghighatnejad",
+      "name": "Kiana Haghighatnejad Chobari",
+      "alternateName": "کیانا حقیقت‌نژاد چوبری",
+      "jobTitle": "Co-Founder, Architectural & BIM Designer, Building Energy & LCA Specialist",
+      "worksFor": {
+        "@id": "https://bpsimulation.ir/#studio"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Politecnico di Torino"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Tehran University of Art"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Guilan"
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/kiana-haghighat-nejad-/",
+        "https://scholar.google.com/citations?user=KO6U308AAAAJ&hl=en",
+        "https://orcid.org/0000-0002-3742-3539"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "BPSimulation Weather File Tools",
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "Windows, macOS (Rhino / Grasshopper)",
+      "url": "https://www.food4rhino.com/en/app/bpsimulation-weather-file-tools",
+      "author": {
+        "@id": "https://bpsimulation.ir/#hamed-sangin"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "ChameleonPCM",
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "Windows, macOS (Rhino / Grasshopper)",
+      "url": "https://www.food4rhino.com/en/app/chameleonpcm",
+      "author": {
+        "@id": "https://bpsimulation.ir/#hamed-sangin"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "ITMY — EnergyPlus Weather (EPW) Files for 74 Iranian Cities",
+      "description": "Open-access EnergyPlus Weather (EPW) climatic files for 74 cities across Iran sourced from BHRC data for energy modeling and building performance simulation.",
+      "url": "https://github.com/hamedsangin/ITMY",
+      "creator": {
+        "@id": "https://bpsimulation.ir/#hamed-sangin"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bpsimulation.ir/fa/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "استودیو آرکلیما (BPSimulation.ir) چه خدماتی ارائه می‌دهد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خدمات ما شامل شبیه‌سازی عملکرد ساختمان (انرژی، نور روز، آسایش حرارتی، جریان هوا CFD و آکوستیک)، مدل‌سازی و هماهنگی BIM (رویت، راینو، گرس‌هاپر)، ارزیابی چرخه حیات (One Click LCA و EPD)، طراحی BIPV و راه‌حل‌های مبتنی بر طبیعت، و همچنین برگزاری کارگاه‌های آموزشی و مشاوره پژوهشی است."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا امکان همکاری با کارفرمایان در ایران و اروپا وجود دارد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. هر دو بنیان‌گذار ساکن بولزانو (ایتالیا) هستند و به سه زبان فارسی، انگلیسی و ایتالیایی فعالیت می‌کنند. همکاری با دفاتر معماری، مهندسان مشاور، کارفرمایان و دانشگاه‌ها در ایران، ایتالیا و سراسر جهان به‌صورت ریموت و ساختارمند انجام می‌شود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "در پروژه‌ها از چه نرم‌افزارها و موتورهای تحلیلی استفاده می‌کنید؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ما از ابزارهای معتبر علمی و صنعتی شامل EnergyPlus، Ladybug Tools، Honeybee، Radiance، DIALux evo، Eddy3D، Butterfly، ODEON، ENVI-met، One Click LCA، SimaPro، Revit، Rhino، Grasshopper، Wallacei، jEPlus، QGIS و پایتون استفاده می‌کنیم."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "چطور می‌توانم فایل‌های آب‌وهوایی EPW ایران (ITMY) و پلاگین‌های گرس‌هاپر را دانلود کنم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "هر دو به‌صورت کاملاً رایگان در بخش «ابزارها و پژوهش‌ها» در همین صفحه لینک شده‌اند: مخزن ITMY در گیت‌هاب شامل فایل‌های EPW برای ۷۴ شهر ایران است و پلاگین‌های BPSimulation Weather File Tools و ChameleonPCM به‌صورت آزاد در سایت Food4Rhino قابل دانلود هستند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا دوره آموزشی خصوصی برای تیم‌ها یا مشاوره پایان‌نامه و مقاله هم دارید؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله. امکان برگزاری کارگاه‌های اختصاصی برای دفاتر معماری (BIM، Revit Insight، Ladybug/Honeybee، EnergyPlus و نور روز) و همچنین منتورینگ روش‌شناسی پژوهش، مقالات Q1 و مسابقات بین‌المللی مانند Solar Decathlon فراهم است."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">رفتن به محتوای اصلی</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="آرکلیما — BPSimulation.ir">
+        <svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <rect width="64" height="64" rx="12" fill="currentColor" class="mark-bg"/>
+    <rect x="7" y="7" width="50" height="50" rx="7" stroke="#EAE4D9" stroke-opacity="0.3" stroke-width="1.5"/>
+    <path d="M16 36C16 27.1634 23.1634 20 32 20C40.8366 20 48 27.1634 48 36H16Z" class="mark-sun"/>
+    <rect x="14" y="38.5" width="36" height="3" rx="1.5" fill="#F6F3EE"/>
+    <rect x="19" y="44.5" width="26" height="2.5" rx="1.25" fill="#EAE4D9" fill-opacity="0.78"/>
+    <rect x="25" y="50" width="14" height="2.5" rx="1.25" fill="#EAE4D9" fill-opacity="0.5"/>
+  </svg>
+        <span class="brand-text">
+          <span class="brand-name">آرکلیما</span>
+          <span class="brand-domain">BPSimulation.ir</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#services">خدمات</a>
+        <a href="#work">ابزارها و پژوهش‌ها</a>
+        <a href="#founders">بنیان‌گذاران</a>
+        <a href="#channels">شبکه‌ها و مسیرها</a>
+        <a href="#faq">پرسش‌ها</a>
+        <a class="nav-cta" href="#contact">شروع همکاری</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="navigation" aria-label="Language switcher">
+          <a class="lang-link" href="../" hreflang="en" lang="en">EN</a><a class="lang-link is-active" href="./" hreflang="fa" lang="fa" aria-current="page">فارسی</a><a class="lang-link" href="../it/" hreflang="it" lang="it">IT</a>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="تغییر تم روشن و تیره" title="تغییر تم روشن و تیره">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5V5M12 19v2.5M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2.5 12H5M19 12h2.5M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="باز کردن منو">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#services">خدمات</a>
+        <a href="#work">ابزارها و پژوهش‌ها</a>
+        <a href="#founders">بنیان‌گذاران</a>
+        <a href="#channels">شبکه‌ها و مسیرها</a>
+        <a href="#faq">پرسش‌ها</a>
+        <a class="drawer-cta" href="#contact">شروع همکاری</a>
+        <div class="drawer-langs" aria-label="Language switcher mobile">
+          <a class="lang-link" href="../" hreflang="en" lang="en">EN</a><a class="lang-link is-active" href="./" hreflang="fa" lang="fa" aria-current="page">فارسی</a><a class="lang-link" href="../it/" hreflang="it" lang="it">IT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-copy">
+          <p class="eyebrow">بولزانو، ایتالیا و همکاری بین‌المللی · BPSIMULATION.IR</p>
+          <h1 id="hero-heading">معماری اقلیمی و مهندسی عملکرد ساختمان، مبتنی بر شبیه‌سازی و داده.</h1>
+          <p class="hero-lead">«آرکلیما» استودیوی مستقل شبیه‌سازی عملکرد ساختمان (BPS)، مدل‌سازی BIM و طراحی پایدار با بنیان‌گذاری حامد سنگین و کیانا حقیقت‌نژاد چوبری است — پلی میان پژوهش‌های علمی تراز اول و اجرای دقیق معماری.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="hero-cta-primary" href="#contact">درخواست مشاوره و پروژه</a>
+            <a class="btn btn-secondary" id="hero-cta-secondary" href="#services">مشاهده خدمات</a>
+          </div>
+        </div>
+
+        <figure class="hero-visual">
+          <div class="hero-frame">
+            <picture>
+              <source srcset="../assets/images/hero-pavilion.webp" type="image/webp">
+              <img src="../assets/images/hero-pavilion.jpg" alt="معماری معاصر اقلیمی با لوورهای سفالی و سنگ تراورتن زیر نور طبیعی آلپ" width="1344" height="756" fetchpriority="high" decoding="async">
+            </picture>
+          </div>
+          <figcaption class="hero-caption">
+            <span>هندسه خورشیدی، عملکرد پوسته و کیفیت فضایی — طراحی‌شده بر پایه فیزیک ساختمان و اقلیم.</span>
+            <span class="coords">46.4983° N · 11.3548° E</span>
+          </figcaption>
+        </figure>
+
+        <div class="metrics-strip" aria-label="Studio credentials">
+          <div class="metric-cell">
+            <span class="metric-value">+۱۴</span>
+            <span class="metric-label">مقاله علمی در ژورنال‌های معتبر Q1</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-value">۷۴</span>
+            <span class="metric-label">شهر ایران در مجموعه رایگان ITMY</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-value">۲</span>
+            <span class="metric-label">پلاگین آزاد گرس‌هاپر در Food4Rhino</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-value">+۱۰</span>
+            <span class="metric-label">سال تجربه شبیه‌سازی، BIM و تدریس</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">۰۱ / خدمات تخصصی</p>
+          <h2 id="services-heading">علم دقیق ساختمان، در خدمت معماری قابل ساخت.</h2>
+          <p class="section-lead">از بهینه‌سازی پوسته در مراحل اولیه طراحی تا هماهنگی BIM، ارزیابی کربن چرخه حیات (LCA) و آموزش تخصصی تیم‌ها — هر پروژه بر پایه موتورهای شبیه‌سازی معتبر و گزارش‌های شفاف تحویل داده می‌شود.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="mono-index">۰۱</span>
+              <h3>شبیه‌سازی عملکرد ساختمان (BPS)</h3>
+            </div>
+            <p class="service-summary">مدل‌سازی کمی مصرف انرژی، نور روز، خیرگی، آسایش حرارتی، تهویه طبیعی و آکوستیک فضایی در اقلیم‌های گرم‌وخُشک، معتدل و کوهستانی.</p>
+            <ul class="service-list">
+              <li>شبیه‌سازی کامل انرژی ساختمان و بهینه‌سازی راهبردهای غیرفعال</li>
+              <li>تحلیل نور روز، نورپردازی زیستی (Circadian) و آسایش بصری</li>
+              <li>تحلیل جریان هوا، باد شهری (CFD) و آکوستیک فضاهای داخلی</li>
+              <li>بهینه‌سازی چندهدفه پارامتریک پوسته و سایه‌بان‌های معماری</li>
+            </ul>
+            <div class="tool-row" aria-label="Software and methods">
+              <span class="tool-chip">EnergyPlus</span><span class="tool-chip">Ladybug &amp; Honeybee</span><span class="tool-chip">Radiance</span><span class="tool-chip">DIALux evo</span><span class="tool-chip">Eddy3D / CFD</span><span class="tool-chip">Wallacei</span>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="mono-index">۰۲</span>
+              <h3>طراحی معماری، BIM و هماهنگی سازه‌ای</h3>
+            </div>
+            <p class="service-summary">طراحی معماری و پیاده‌سازی یکپارچه BIM با تلفیق هندسه پارامتریک، هماهنگی دقیق معماری و سازه، و مدیریت محیط داده مشترک (CDE).</p>
+            <ul class="service-list">
+              <li>مدل‌سازی، هماهنگی BIM و استقرار جریان کاری CDE</li>
+              <li>هم‌افزایی طراحی معماری و الزامات سازه‌ای در فاز اجرا</li>
+              <li>طراحی پارامتریک نما و سامانه‌های سایه‌بان هوشمند</li>
+              <li>ارائه تعاملی فضا در واقعیت مجازی و افزوده (VR/AR)</li>
+            </ul>
+            <div class="tool-row" aria-label="Software and methods">
+              <span class="tool-chip">Revit</span><span class="tool-chip">Rhino</span><span class="tool-chip">Grasshopper</span><span class="tool-chip">BIM / CDE</span><span class="tool-chip">Revit Insight</span><span class="tool-chip">VR / AR</span>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="mono-index">۰۳</span>
+              <h3>ارزیابی چرخه حیات (LCA)، خورشیدی و اقلیم شهری</h3>
+            </div>
+            <p class="service-summary">راهکارهای کربن‌زدایی شامل ارزیابی کربن نهفته و بهره‌برداری، فتوولتائیک یکپارچه با ساختمان (BIPV)، مواد تغییرفازدهنده (PCM) و راه‌حل‌های مبتنی بر طبیعت (NbS).</p>
+            <ul class="service-list">
+              <li>ارزیابی چرخه حیات ساختمان (LCA) و تحلیل EPD مصالح</li>
+              <li>مطالعه تولید برق و سایه‌اندازی پنل‌های BIPV در نما و بام</li>
+              <li>تحلیل خرداقلیم شهری، بام سبز و کاهش موج گرما</li>
+              <li>پایش جزیره گرمایی شهری (UHI) با GIS و سنجش از دور</li>
+            </ul>
+            <div class="tool-row" aria-label="Software and methods">
+              <span class="tool-chip">One Click LCA</span><span class="tool-chip">SimaPro</span><span class="tool-chip">ENVI-met</span><span class="tool-chip">QGIS</span><span class="tool-chip">Python / ML</span><span class="tool-chip">ChameleonPCM</span>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="mono-index">۰۴</span>
+              <h3>آموزش، کارگاه‌های تخصصی و مشاوره پژوهشی</h3>
+            </div>
+            <p class="service-summary">آموزش کاربردی برای دفاتر معماری، شرکت‌های مهندسی، دانشگاه‌ها و پژوهشگران — تبدیل ابزارهای پیچیده شبیه‌سازی به یک فرآیند شفاف و تکرارپذیر.</p>
+            <ul class="service-list">
+              <li>کارگاه‌های اختصاصی Ladybug، Honeybee، EnergyPlus و Revit Insight</li>
+              <li>مشاوره روش‌شناسی پایان‌نامه، مقاله Q1 و چارچوب‌های بهینه‌سازی</li>
+              <li>منتورینگ تیم‌های مسابقات بین‌المللی (همچون Solar Decathlon)</li>
+              <li>توسعه اسکریپت‌های سفارشی گرس‌هاپر و پردازش داده‌های اقلیمی</li>
+            </ul>
+            <div class="tool-row" aria-label="Software and methods">
+              <span class="tool-chip">آموزش اختصاصی</span><span class="tool-chip">تدریس دانشگاهی</span><span class="tool-chip">مشاوره مقاله Q1</span><span class="tool-chip">اسکریپت سفارشی</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="studies-grid" aria-label="Architectural focus studies">
+          <figure class="study-figure reveal">
+            <div class="study-media">
+              <picture>
+                <source srcset="../assets/images/daylight-model.webp" type="image/webp">
+                <img src="../assets/images/daylight-model.jpg" alt="کالیبراسیون دقیق رف‌های نوری، سایه‌بان‌ها و خرداقلیم حیاط پیش از ورود پروژه به مرحله ساخت." width="1000" height="750" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>
+              <span class="study-tag">فیزیک نور روز و آسایش حرارتی</span>
+              <p>کالیبراسیون دقیق رف‌های نوری، سایه‌بان‌ها و خرداقلیم حیاط پیش از ورود پروژه به مرحله ساخت.</p>
+            </figcaption>
+          </figure>
+          <figure class="study-figure reveal">
+            <div class="study-media">
+              <picture>
+                <source srcset="../assets/images/bipv-facade.webp" type="image/webp">
+                <img src="../assets/images/bipv-facade.jpg" alt="ایجاد تعادل میان تولید انرژی خورشیدی، کنترل تابش و پوسته‌های سبز در برابر گرمایش شهری." width="1000" height="750" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>
+              <span class="study-tag">نمای خورشیدی (BIPV) و پوسته سبز</span>
+              <p>ایجاد تعادل میان تولید انرژی خورشیدی، کنترل تابش و پوسته‌های سبز در برابر گرمایش شهری.</p>
+            </figcaption>
+          </figure>
+          <figure class="study-figure reveal">
+            <div class="study-media">
+              <picture>
+                <source srcset="../assets/images/studio-materials.webp" type="image/webp">
+                <img src="../assets/images/studio-materials.jpg" alt="پیوند مستقیم میان انتخاب مصالح ساختمانی، بودجه کربن (EPD) و مدل‌های هماهنگ‌شده BIM." width="1000" height="750" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>
+              <span class="study-tag">مدل‌سازی BIM و کربن مصالح (LCA)</span>
+              <p>پیوند مستقیم میان انتخاب مصالح ساختمانی، بودجه کربن (EPD) و مدل‌های هماهنگ‌شده BIM.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section class="section section-tinted" id="approach" aria-labelledby="approach-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">۰۲ / روش کار ما</p>
+          <h2 id="approach-heading">از نخستین ایده اقلیمی تا تحویل مستند و قابل استناد.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-num">۰۱</span>
+            <h3>اقلیم‌شناسی و شناخت دقیق پروژه</h3>
+            <p>هر پروژه با داده‌های آب‌وهوایی معتبر (TMY/EPW)، سناریوهای تغییر اقلیم آینده، هندسه خورشیدی و محدودیت‌های کارفرما آغاز می‌شود تا شاخص‌های هدف دقیق تعیین شوند.</p>
+          </article>
+          <article class="step-card reveal">
+            <span class="step-num">۰۲</span>
+            <h3>شبیه‌سازی تکراری و بهینه‌سازی چندهدفه</h3>
+            <p>گزینه‌های پوسته، نسبت پنجره، سایه‌بان، BIPV و بام سبز را با موتورهای فیزیکی کالیبره‌شده و الگوریتم‌های بهینه‌سازی می‌سنجیم تا بهترین تعادل عملکردی آشکار شود.</p>
+          </article>
+          <article class="step-card reveal">
+            <span class="step-num">۰۳</span>
+            <h3>خروجی اجرایی، مدل تمیز و انتقال دانش</h3>
+            <p>به‌جای جداول پیچیده و غیرقابل فهم، گزارش‌های گرافیکی شفاف، مدل‌های استاندارد BIM/Grasshopper و توصیه‌های دقیق طراحی برای کارفرما یا چاپ علمی تحویل می‌گیرید.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Tools, Research & Books -->
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="eyebrow">۰۳ / ابزارهای آزاد، پژوهش‌ها و کتاب‌ها</p>
+            <h2 id="work-heading">استوار بر ابزارهای متن‌باز و پژوهش‌های داوری‌شده.</h2>
+            <p class="section-lead">خدمات مشاوره‌ای ما مستقیم از دل توسعه ابزارهای آزاد، دادگان اقلیمی ایران، مقالات ژورنال‌های Q1 و کتاب‌های تخصصی منتشرشده شکل گرفته است.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects and research">
+            <button type="button" class="filter-btn is-active" id="filter-all" data-filter="all" aria-pressed="true">همه آثار</button>
+          <button type="button" class="filter-btn" id="filter-tools" data-filter="tools" aria-pressed="false">ابزارها و داده‌ها</button>
+          <button type="button" class="filter-btn" id="filter-research" data-filter="research" aria-pressed="false">مقالات Q1</button>
+          <button type="button" class="filter-btn" id="filter-books" data-filter="books" aria-pressed="false">کتاب‌ها</button>
+          </div>
+        </div>
+
+        <div class="work-grid" id="work-grid">
+          <article class="work-card reveal" data-category="tools">
+            <div class="work-meta">
+              <span class="work-badge">پلاگین گرس‌هاپر · Food4Rhino</span>
+              <span class="work-year">ابزار رایگان</span>
+            </div>
+            <h3>BPSimulation Weather File Tools</h3>
+            <p>پلاگین آزاد گرس‌هاپر ساخته‌شده زیر مجموعه BPSimulation برای خوانش، ویرایش و تحلیل فایل‌های آب‌وهوایی EnergyPlus (EPW) به‌صورت مستقیم در محیط راینو.</p>
+            <a class="text-link" href="https://www.food4rhino.com/en/app/bpsimulation-weather-file-tools" target="_blank" rel="noopener noreferrer">
+              <span>دانلود از Food4Rhino</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="tools">
+            <div class="work-meta">
+              <span class="work-badge">دادگان اقلیمی آزاد · GitHub</span>
+              <span class="work-year">۷۴ شهر ایران</span>
+            </div>
+            <h3>مجموعه فایل‌های آب‌وهوایی EPW ایران (ITMY)</h3>
+            <p>مخزن رایگان فایل‌های اقلیمی EnergyPlus (EPW) برای ۷۴ شهر ایران بر پایه داده‌های مرکز تحقیقات راه، مسکن و شهرسازی — مرجع کاربردی برای شبیه‌سازی انرژی و نور روز در ایران.</p>
+            <a class="text-link" href="https://github.com/hamedsangin/ITMY" target="_blank" rel="noopener noreferrer">
+              <span>دریافت از گیت‌هاب</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="tools">
+            <div class="work-meta">
+              <span class="work-badge">پلاگین گرس‌هاپر · Food4Rhino</span>
+              <span class="work-year">ابزار رایگان</span>
+            </div>
+            <h3>پلاگین ChameleonPCM</h3>
+            <p>مجموعه کامپوننت‌های تخصصی گرس‌هاپر برای شبیه‌سازی پویا و ارزیابی حرارتی مواد تغییرفازدهنده (PCM) در جداره ساختمان با موتور EnergyPlus.</p>
+            <a class="text-link" href="https://www.food4rhino.com/en/app/chameleonpcm" target="_blank" rel="noopener noreferrer">
+              <span>مشاهده در Food4Rhino</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="tools">
+            <div class="work-meta">
+              <span class="work-badge">برنده چالش ACS · هکاتون NOI ایتالیا</span>
+              <span class="work-year">۲۰۲۶</span>
+            </div>
+            <h3>Resilience Room (Agent-101)</h3>
+            <p>پروژه برنده در NOI Techpark بولزانو — سامانه تصمیم‌یار چندعامله هوشمند (Multi-Agent AI) برای مدیریت بحران‌ها و امواج گرمایی شهری بر پایه داده‌های باز تیرول جنوبی.</p>
+            <a class="text-link" href="https://github.com/hamedsangin/agent-101-resilience-room" target="_blank" rel="noopener noreferrer">
+              <span>مشاهده پروژه</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="research">
+            <div class="work-meta">
+              <span class="work-badge">ژورنال Energy and Buildings (Q1)</span>
+              <span class="work-year">پژوهش مشترک</span>
+            </div>
+            <h3>عملکرد انرژی فتوولتائیک یکپارچه با ساختمان (BIPV) در برج‌های تهران</h3>
+            <p>مطالعه مشترک بر روی نمای خورشیدی و بام ساختمان‌های بلندمرتبه برای ارزیابی تولید برق، بار حرارتی و بهینه‌سازی طراحی پوسته.</p>
+            <a class="text-link" href="https://doi.org/10.1016/j.enbuild.2020.110707" target="_blank" rel="noopener noreferrer">
+              <span>مطالعه مقاله (DOI)</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="research">
+            <div class="work-meta">
+              <span class="work-badge">ژورنال Energy Reports (Q1)</span>
+              <span class="work-year">۲۰۲۶ · مشترک</span>
+            </div>
+            <h3>اثر جزیره گرمایی شهری (UHI) بر بازده پنل‌های فتوولتائیک در مشهد</h3>
+            <p>پژوهش مشترک درباره پیوند میان خرداقلیم شهری و دمای عملکرد پنل‌های خورشیدی در بافت شهری نیمه‌خشک.</p>
+            <a class="text-link" href="https://doi.org/10.1016/j.egyr.2026.109044" target="_blank" rel="noopener noreferrer">
+              <span>مطالعه مقاله (DOI)</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="research">
+            <div class="work-meta">
+              <span class="work-badge">ژورنال Buildings (Q1)</span>
+              <span class="work-year">پژوهش مشترک</span>
+            </div>
+            <h3>روش‌شناسی طراحی پوسته برای بهینه‌سازی هم‌زمان نور روز و تهویه طبیعی</h3>
+            <p>چارچوب محاسباتی برای ارتقای هم‌زمان کیفیت روشنایی طبیعی، آسایش بصری و جریان تهویه متقابل در پوسته‌های معماری.</p>
+            <a class="text-link" href="https://doi.org/10.3390/buildings13112840" target="_blank" rel="noopener noreferrer">
+              <span>مطالعه مقاله (DOI)</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="research">
+            <div class="work-meta">
+              <span class="work-badge">ژورنال Building and Environment (Q1)</span>
+              <span class="work-year">۲۰۲۴</span>
+            </div>
+            <h3>بهینه‌سازی چندهدفه انرژی و نور روز پوسته مدارس در اقلیم‌های ایران</h3>
+            <p>چارچوب بهینه‌سازی در اقلیم‌های بیابانی، نیمه‌خشک و مدیترانه‌ای ایران برای ارتقای کیفیت نور کلاس‌ها همراه با کاهش مصرف سالانه انرژی.</p>
+            <a class="text-link" href="https://doi.org/10.1016/j.buildenv.2024.111424" target="_blank" rel="noopener noreferrer">
+              <span>مطالعه مقاله (DOI)</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="research">
+            <div class="work-meta">
+              <span class="work-badge">ژورنال Energy Reports (Q1)</span>
+              <span class="work-year">۲۰۲۶</span>
+            </div>
+            <h3>پوسته‌های تطبیقی زیست‌الهام (Biomimetic) برای انرژی، نور روز و آب</h3>
+            <p>ارزیابی یکپارچه نماهای تطبیقی زیست‌الهام جهت ایجاد تعادل میان کنترل تابش، استقلال نور روز و عملکرد رطوبتی در اقلیم‌های نیمه‌خشک.</p>
+            <a class="text-link" href="https://doi.org/10.1016/j.egyr.2026.109591" target="_blank" rel="noopener noreferrer">
+              <span>مطالعه مقاله (DOI)</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="books">
+            <div class="work-meta">
+              <span class="work-badge">تألیف مشترک · کتابخانه ملی ایران</span>
+              <span class="work-year">کتاب تخصصی</span>
+            </div>
+            <h3>مروری بر استراتژی‌های طراحی غیرفعال در سرمایش و گرمایش</h3>
+            <p>کتاب مرجع معماری با تمرکز بر گرمایش غیرفعال خورشیدی، تهویه طبیعی، جرم حرارتی و راهکارهای سازگاری اقلیمی.</p>
+            <a class="text-link" href="http://opac.nlai.ir/opac-prod/bibliographic/8689219" target="_blank" rel="noopener noreferrer">
+              <span>مشاهده در کتابخانه ملی</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="books">
+            <div class="work-meta">
+              <span class="work-badge">ترجمه مشترک · فیزیک ساختمان</span>
+              <span class="work-year">کتاب تخصصی</span>
+            </div>
+            <h3>دینامیک سیالات محاسباتی (CFD) در طراحی ساختمان</h3>
+            <p>ترجمه تخصصی از انگلیسی به فارسی جهت ارائه روش‌های کاربردی تحلیل جریان هوا، تهویه و مهندسی باد به معماران و مهندسان فارسی‌زبان.</p>
+            <a class="text-link" href="http://opac.nlai.ir/opac-prod/bibliographic/8693142" target="_blank" rel="noopener noreferrer">
+              <span>مشاهده در کتابخانه ملی</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="books">
+            <div class="work-meta">
+              <span class="work-badge">مجموعه تألیفی · فناوری‌های نوین</span>
+              <span class="work-year">۲ جلد</span>
+            </div>
+            <h3>راهنمای شش‌مرحله‌ای طراحی با واقعیت مجازی (VR) و واقعیت افزوده (AR)</h3>
+            <p>دو کتاب کاربردی درباره به‌کارگیری VR و AR در ارائه فضایی معماری، تعامل کاربر و کاهش مصرف انرژی ساختمان‌ها.</p>
+            <a class="text-link" href="http://opac.nlai.ir/opac-prod/bibliographic/8900347" target="_blank" rel="noopener noreferrer">
+              <span>مشاهده در کتابخانه ملی</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founders Section (Exclusively Hamed Sangin & Kiana Haghighatnejad Chobari) -->
+    <section class="section section-tinted" id="founders" aria-labelledby="founders-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">۰۴ / بنیان‌گذاران</p>
+          <h2 id="founders-heading">دو تخصص مکمل، در یک استودیو.</h2>
+          <p class="section-lead">استودیو آرکلیما (BPSimulation.ir) به‌صورت مستقیم توسط دو بنیان‌گذار خود اداره می‌شود — تلفیقی از طراحی معماری و BIM، شناخت سازه، فیزیک انرژی ساختمان و پژوهش اقلیمی میان اروپا و ایران.</p>
+        </div>
+
+        <div class="founders-grid">
+          <article class="founder-card reveal" id="founder-hamed">
+            <div class="founder-top">
+              <div class="founder-monogram" aria-hidden="true">HS</div>
+              <div class="founder-identity">
+                <h3>حامد سنگین</h3>
+                <p class="founder-role">هم‌بنیان‌گذار · متخصص شبیه‌سازی عملکرد ساختمان، اقلیم شهری و BIM</p>
+                <span class="founder-loc">بولزانو، ایتالیا</span>
+              </div>
+            </div>
+            <p class="founder-bio">پژوهشگر میان‌رشته‌ای در مؤسسه انرژی‌های تجدیدپذیر Eurac Research (بولزانو) و دانشجوی مستر سطح دوم BIM در دانشگاه پیزا. دارای دو مدرک کارشناسی‌ارشد مهندسی محیط‌زیست و سرزمین (گرایش تغییر اقلیم — پلی‌تکنیک تورین) و معماری پایدار (دانشگاه هنر تهران) و کارشناسی مهندسی عمران.</p>
+            <ul class="founder-highlights">
+              <li>پژوهشگر مؤسسه Eurac Research (راه‌حل‌های مبتنی بر طبیعت و خرداقلیم شهری)</li>
+              <li>پژوهشگر برگزیده برنامه Google Antigravity for Science (۲۰۲۶–۲۰۲۷) و OpenAI</li>
+              <li>شاخص H-index برابر ۹ در گوگل اسکالر · داور بیش از ۲۳ ژورنال بین‌المللی Q1/Q2</li>
+              <li>توسعه‌دهنده پلاگین‌های BPSimulation Weather Tools، ChameleonPCM و مخزن ITMY ایران</li>
+            </ul>
+            <div class="founder-links">
+              <a class="profile-link" href="https://hamedsangin.cv/" target="_blank" rel="noopener noreferrer"><span>رزومه آکادمیک</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://scholar.google.com/citations?user=AbOPpfAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><span>Google Scholar</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://www.linkedin.com/in/hamedsangin" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://github.com/hamedsangin" target="_blank" rel="noopener noreferrer"><span>GitHub</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://orcid.org/0000-0002-1446-2500" target="_blank" rel="noopener noreferrer"><span>ORCID</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </article>
+          <article class="founder-card reveal" id="founder-kiana">
+            <div class="founder-top">
+              <div class="founder-monogram" aria-hidden="true">KH</div>
+              <div class="founder-identity">
+                <h3>کیانا حقیقت‌نژاد چوبری</h3>
+                <p class="founder-role">هم‌بنیان‌گذار · معمار، طراح BIM و متخصص انرژی و LCA</p>
+                <span class="founder-loc">بولزانو، ایتالیا</span>
+              </div>
+            </div>
+            <p class="founder-bio">طراح معماری و BIM در دفتر Studio Sartori Piazzi srl (بولزانو، ایتالیا)، با سابقه کار به‌عنوان طراح و تحلیل‌گر سازه در MAD Ingegneria srl و پژوهشگر در Eurac Research. دارای دو مدرک کارشناسی‌ارشد مهندسی محیط‌زیست و سرزمین (پلی‌تکنیک تورین) و معماری پایدار (دانشگاه هنر تهران) و کارشناسی معماری (دانشگاه گیلان).</p>
+            <ul class="founder-highlights">
+              <li>طراح معماری و BIM در استودیو Sartori Piazzi srl در بولزانو، ایتالیا</li>
+              <li>پژوهش ارشد در پلی‌تکنیک تورین درباره کاهش جزیره گرمایی شهری با سنجش از دور</li>
+              <li>دارای گواهینامه‌های One Click LCA و EPD · متخصص Revit، Rhino، Grasshopper و EnergyPlus</li>
+              <li>نویسنده مقالات Q1 (Energy &amp; Buildings، Energy Reports، Buildings) و مدرس BIM و BPS از ۱۳۹۵</li>
+            </ul>
+            <div class="founder-links">
+              <a class="profile-link" href="https://www.linkedin.com/in/kiana-haghighat-nejad-/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://scholar.google.com/citations?user=KO6U308AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><span>Google Scholar</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://orcid.org/0000-0002-3742-3539" target="_blank" rel="noopener noreferrer"><span>ORCID</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://webthesis.biblio.polito.it/32612/" target="_blank" rel="noopener noreferrer"><span>پایان‌نامه PoliTo</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ecosystem & Channels -->
+    <section class="section" id="channels" aria-labelledby="channels-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">۰۵ / اکوسیستم و شبکه‌ها</p>
+          <h2 id="channels-heading">درگاه مرکزی آثار، آموزش‌ها و فعالیت‌های ما.</h2>
+          <p class="section-lead">وب‌سایت BPSimulation.ir پایگاه اصلی اتصال خدمات مشاوره‌ای، رزومه علمی، ابزارهای آزاد و به‌زودی کانال یوتیوب آموزشی و صفحه هنری ما خواهد بود.</p>
+        </div>
+
+        <div class="channels-grid">
+          <a class="channel-card is-live reveal" href="https://hamedsangin.cv/" target="_blank" rel="noopener noreferrer">
+            <span class="channel-tag">پورتفولیو و رزومه علمی</span>
+            <h3>hamedsangin.cv</h3>
+            <p>رزومه کامل آکادمیک، فهرست کامل مقالات Q1، سوابق داوری بین‌المللی و دانلود فایل PDF رزومه.</p>
+            <span class="channel-cta"><span>مشاهده وب‌سایت</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a class="channel-card is-live reveal" href="https://github.com/hamedsangin" target="_blank" rel="noopener noreferrer">
+            <span class="channel-tag">کدهای آزاد و دادگان اقلیمی</span>
+            <h3>GitHub و Food4Rhino</h3>
+            <p>مخازن رایگان از جمله فایل‌های آب‌وهوایی ۷۴ شهر ایران (ITMY)، پروژه Agent-101 و پلاگین‌های گرس‌هاپر.</p>
+            <span class="channel-cta"><span>مشاهده گیت‌هاب</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a class="channel-card is-live reveal" href="https://www.instagram.com/hamed.sangin/" target="_blank" rel="noopener noreferrer">
+            <span class="channel-tag">ارتباط مستقیم و روزمره</span>
+            <h3>اینستاگرام و تلگرام</h3>
+            <p>پیگیری یادداشت‌های تخصصی، روند کارهای محاسباتی، اسکیس‌ها و ارتباط سریع برای همکاری.</p>
+            <span class="channel-cta"><span>@hamed.sangin</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <div class="channel-card is-soon reveal" aria-label="کانال یوتیوب">
+            <span class="channel-tag">آموزش ویدیویی · به‌زودی</span>
+            <h3>کانال یوتیوب</h3>
+            <p>آموزش‌های ساختارمند فارسی و انگلیسی شامل Ladybug Tools، Honeybee، EnergyPlus، مدل‌سازی BIM و معماری اقلیمی.</p>
+            <span class="channel-status">به‌زودی راه‌اندازی می‌شود</span>
+          </div>
+          <div class="channel-card is-soon reveal" aria-label="صفحه هنری و طراحی">
+            <span class="channel-tag">آرشیو هنری · به‌زودی</span>
+            <h3>صفحه هنری و طراحی</h3>
+            <p>گالری منتخب طراحی‌ها، مطالعات نور و فرم، تصویرسازی‌های معماری و آثار هنری مستقل.</p>
+            <span class="channel-status">به‌زودی راه‌اندازی می‌شود</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-tinted" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-layout">
+        <div class="section-head">
+          <p class="eyebrow">۰۶ / پرسش‌های متداول</p>
+          <h2 id="faq-heading">پاسخ پرسش‌های رایج پیش از شروع همکاری.</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary id="faq-q-1">
+              <span>استودیو آرکلیما (BPSimulation.ir) چه خدماتی ارائه می‌دهد؟</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>خدمات ما شامل شبیه‌سازی عملکرد ساختمان (انرژی، نور روز، آسایش حرارتی، جریان هوا CFD و آکوستیک)، مدل‌سازی و هماهنگی BIM (رویت، راینو، گرس‌هاپر)، ارزیابی چرخه حیات (One Click LCA و EPD)، طراحی BIPV و راه‌حل‌های مبتنی بر طبیعت، و همچنین برگزاری کارگاه‌های آموزشی و مشاوره پژوهشی است.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary id="faq-q-2">
+              <span>آیا امکان همکاری با کارفرمایان در ایران و اروپا وجود دارد؟</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>بله. هر دو بنیان‌گذار ساکن بولزانو (ایتالیا) هستند و به سه زبان فارسی، انگلیسی و ایتالیایی فعالیت می‌کنند. همکاری با دفاتر معماری، مهندسان مشاور، کارفرمایان و دانشگاه‌ها در ایران، ایتالیا و سراسر جهان به‌صورت ریموت و ساختارمند انجام می‌شود.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary id="faq-q-3">
+              <span>در پروژه‌ها از چه نرم‌افزارها و موتورهای تحلیلی استفاده می‌کنید؟</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>ما از ابزارهای معتبر علمی و صنعتی شامل EnergyPlus، Ladybug Tools، Honeybee، Radiance، DIALux evo، Eddy3D، Butterfly، ODEON، ENVI-met، One Click LCA، SimaPro، Revit، Rhino، Grasshopper، Wallacei، jEPlus، QGIS و پایتون استفاده می‌کنیم.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary id="faq-q-4">
+              <span>چطور می‌توانم فایل‌های آب‌وهوایی EPW ایران (ITMY) و پلاگین‌های گرس‌هاپر را دانلود کنم؟</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>هر دو به‌صورت کاملاً رایگان در بخش «ابزارها و پژوهش‌ها» در همین صفحه لینک شده‌اند: مخزن ITMY در گیت‌هاب شامل فایل‌های EPW برای ۷۴ شهر ایران است و پلاگین‌های BPSimulation Weather File Tools و ChameleonPCM به‌صورت آزاد در سایت Food4Rhino قابل دانلود هستند.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary id="faq-q-5">
+              <span>آیا دوره آموزشی خصوصی برای تیم‌ها یا مشاوره پایان‌نامه و مقاله هم دارید؟</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>بله. امکان برگزاری کارگاه‌های اختصاصی برای دفاتر معماری (BIM، Revit Insight، Ladybug/Honeybee، EnergyPlus و نور روز) و همچنین منتورینگ روش‌شناسی پژوهش، مقالات Q1 و مسابقات بین‌المللی مانند Solar Decathlon فراهم است.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <p class="eyebrow">۰۷ / ارتباط و ثبت سفارش</p>
+          <h2 id="contact-heading">پروژه، پرسش پژوهشی یا کارگاه آموزشی در ذهن دارید؟</h2>
+          <p class="section-lead">کوتاه درباره موضوع پروژه، اقلیم و زمان‌بندی خود بنویسید. پیام شما مستقیم به دست ما می‌رسد و بدون واسطه پاسخ می‌دهیم.</p>
+
+          <div class="contact-blocks">
+            <div class="contact-block">
+              <span class="contact-kicker">موقعیت استودیو</span>
+              <p>بولزانو، تیرول جنوبی، ایتالیا · همکاری ریموت با ایران و سراسر جهان</p>
+            </div>
+
+            <div class="contact-block">
+              <span class="contact-kicker">راه‌های ارتباط مستقیم</span>
+              <div class="direct-actions">
+                <div class="email-reveal-row">
+                  <button type="button" class="reveal-email-btn" id="reveal-hamed-email" data-person="hamed">نمایش ایمیل حامد</button>
+                </div>
+                <div class="email-reveal-row">
+                  <button type="button" class="reveal-email-btn" id="reveal-kiana-email" data-person="kiana">نمایش ایمیل کیانا</button>
+                </div>
+                <a class="telegram-link" id="contact-telegram" href="https://t.me/sir_architect" target="_blank" rel="noopener noreferrer">
+                  <span>پیام مستقیم در تلگرام (@sir_architect)</span>
+                  <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="brief-panel">
+          <h3>تنظیم خلاصه پروژه</h3>
+          <p class="brief-note">متن درخواست شما را مرتب آماده می‌کند تا با یک کلیک در ایمیل ارسال کنید یا کپی نمایید.</p>
+
+          <form class="brief-form" id="project-brief-form" novalidate>
+            <div class="field">
+              <label for="brief-name">نام شما یا نام دفتر</label>
+              <input id="brief-name" name="name" type="text" autocomplete="name" placeholder="مثلاً: سارا احمدی / استودیو معماری..." required>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="brief-topic">نوع همکاری</label>
+                <select id="brief-topic" name="topic">
+                  <option value="شبیه‌سازی عملکرد ساختمان (انرژی / نور روز / CFD)">شبیه‌سازی عملکرد ساختمان (انرژی / نور روز / CFD)</option>
+                <option value="مدل‌سازی BIM و هماهنگی معماری">مدل‌سازی BIM و هماهنگی معماری</option>
+                <option value="ارزیابی چرخه حیات (LCA) / BIPV / اقلیم شهری">ارزیابی چرخه حیات (LCA) / BIPV / اقلیم شهری</option>
+                <option value="کارگاه آموزشی، تدریس یا مشاوره پژوهشی">کارگاه آموزشی، تدریس یا مشاوره پژوهشی</option>
+                <option value="همکاری تحقیقاتی / رسانه / سایر موارد">همکاری تحقیقاتی / رسانه / سایر موارد</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="brief-recipient">گیرنده پیام</label>
+                <select id="brief-recipient" name="recipient">
+                  <option value="both">هر دو بنیان‌گذار (حامد و کیانا)</option>
+                <option value="hamed">حامد سنگین (شبیه‌سازی، اقلیم شهری، BIM، ابزارها)</option>
+                <option value="kiana">کیانا حقیقت‌نژاد (معماری، BIM، LCA، انرژی)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="brief-message">شرح کوتاه پروژه و زمان‌بندی</label>
+              <textarea id="brief-message" name="message" rows="4" placeholder="کاربری ساختمان، شهر یا اقلیم، نیاز تحلیلی یا نرم‌افزاری و زمان تحویل مدنظر..." required></textarea>
+            </div>
+
+            <div class="brief-actions">
+              <button type="submit" class="btn btn-primary" id="brief-submit-email">ارسال با ایمیل</button>
+              <button type="button" class="btn btn-secondary" id="brief-copy-btn">کپی متن درخواست</button>
+            </div>
+            <p class="brief-feedback" id="brief-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <rect width="64" height="64" rx="12" fill="currentColor" class="mark-bg"/>
+    <rect x="7" y="7" width="50" height="50" rx="7" stroke="#EAE4D9" stroke-opacity="0.3" stroke-width="1.5"/>
+    <path d="M16 36C16 27.1634 23.1634 20 32 20C40.8366 20 48 27.1634 48 36H16Z" class="mark-sun"/>
+    <rect x="14" y="38.5" width="36" height="3" rx="1.5" fill="#F6F3EE"/>
+    <rect x="19" y="44.5" width="26" height="2.5" rx="1.25" fill="#EAE4D9" fill-opacity="0.78"/>
+    <rect x="25" y="50" width="14" height="2.5" rx="1.25" fill="#EAE4D9" fill-opacity="0.5"/>
+  </svg>
+          <span class="brand-text">
+            <span class="brand-name">آرکلیما</span>
+            <span class="brand-domain">BPSimulation.ir</span>
+          </span>
+        </div>
+        <p class="footer-tagline">معماری اقلیمی، شبیه‌سازی عملکرد ساختمان، BIM و LCA — بنیان‌گذاری حامد سنگین و کیانا حقیقت‌نژاد چوبری.</p>
+      </div>
+
+      <div class="footer-right">
+        <div class="footer-nav">
+          <a href="#services">خدمات</a>
+          <a href="#work">ابزارها و پژوهش‌ها</a>
+          <a href="#founders">بنیان‌گذاران</a>
+          <a href="#channels">شبکه‌ها و مسیرها</a>
+          <a href="#contact">شروع همکاری</a>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 آرکلیما · BPSimulation.ir</span>
+          <div class="footer-langs"><a class="lang-link" href="../" hreflang="en" lang="en">EN</a><a class="lang-link is-active" href="./" hreflang="fa" lang="fa" aria-current="page">فارسی</a><a class="lang-link" href="../it/" hreflang="it" lang="it">IT</a></div>
+          <a class="back-top" href="#top">بازگشت به بالا ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script id="site-config" type="application/json">{"lang":"fa","hamed":[104,97,109,101,100,46,115,97,110,103,105,110,64,103,109,97,105,108,46,99,111,109],"kiana":[107,105,97,110,97,46,104,97,103,104,105,103,104,97,116,110,101,106,97,100,64,103,109,97,105,108,46,99,111,109],"copyLabel":"کپی","copiedLabel":"کپی شد!","briefCopiedMsg":"متن درخواست در حافظه کپی شد."}</script>
+  <script src="../app.js" defer></script>
+</body>
+</html>
