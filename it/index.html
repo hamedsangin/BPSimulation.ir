@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARCLIMA (BPSimulation.ir) — Simulazione Energetica Edifici, BIM e Architettura Bioclimatica</title>
+  <meta name="description" content="Studio indipendente di simulazione delle prestazioni edilizie (BPS), progettazione BIM, LCA e architettura bioclimatica fondato a Bolzano da Hamed Sangin e Kiana Haghighatnejad Chobari. EnergyPlus, Ladybug Tools, Revit, One Click LCA e ricerca climatica.">
+  <meta name="keywords" content="Simulazione energetica edifici, BPS, Consulenza BIM Bolzano, Architettura bioclimatica Alto Adige, One Click LCA, BIPV, Nature-based Solutions, EnergyPlus, Ladybug Tools, Hamed Sangin, Kiana Haghighatnejad Chobari, ARCLIMA">
+  <meta name="author" content="Hamed Sangin, Kiana Haghighatnejad Chobari">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+  <link rel="canonical" href="https://bpsimulation.ir/it/">
+  <link rel="alternate" hreflang="en" href="https://bpsimulation.ir/">
+  <link rel="alternate" hreflang="fa" href="https://bpsimulation.ir/fa/">
+  <link rel="alternate" hreflang="it" href="https://bpsimulation.ir/it/">
+  <link rel="alternate" hreflang="x-default" href="https://bpsimulation.ir/">
+
+  <!-- Open Graph & Social Previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ARCLIMA — BPSimulation.ir">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="fa_IR">
+  <meta property="og:url" content="https://bpsimulation.ir/it/">
+  <meta property="og:title" content="ARCLIMA (BPSimulation.ir) — Simulazione Energetica Edifici, BIM e Architettura Bioclimatica">
+  <meta property="og:description" content="Studio indipendente di simulazione delle prestazioni edilizie (BPS), progettazione BIM, LCA e architettura bioclimatica fondato a Bolzano da Hamed Sangin e Kiana Haghighatnejad Chobari. EnergyPlus, Ladybug Tools, Revit, One Click LCA e ricerca climatica.">
+  <meta property="og:image" content="https://bpsimulation.ir/assets/images/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Padiglione contemporaneo bioclimatico in legno, pietra travertino e brise-soleil in terracotta nella luce alpina">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@HamedSangin">
+  <meta name="twitter:title" content="ARCLIMA (BPSimulation.ir) — Simulazione Energetica Edifici, BIM e Architettura Bioclimatica">
+  <meta name="twitter:description" content="Studio indipendente di simulazione delle prestazioni edilizie (BPS), progettazione BIM, LCA e architettura bioclimatica fondato a Bolzano da Hamed Sangin e Kiana Haghighatnejad Chobari. EnergyPlus, Ladybug Tools, Revit, One Click LCA e ricerca climatica.">
+  <meta name="twitter:image" content="https://bpsimulation.ir/assets/images/og-cover.jpg">
+
+  <meta name="theme-color" content="#F6F3EE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14191F" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+
+  <!-- Curated Architectural Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Prevent theme flash on first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("arclima-theme");
+        var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (dark ? "dark" : "light"));
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="../styles.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://bpsimulation.ir/#website",
+      "url": "https://bpsimulation.ir/",
+      "name": "ARCLIMA — BPSimulation.ir",
+      "inLanguage": "it",
+      "description": "Studio indipendente di simulazione delle prestazioni edilizie (BPS), progettazione BIM, LCA e architettura bioclimatica fondato a Bolzano da Hamed Sangin e Kiana Haghighatnejad Chobari. EnergyPlus, Ladybug Tools, Revit, One Click LCA e ricerca climatica."
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://bpsimulation.ir/#studio",
+      "name": "ARCLIMA — BPSimulation.ir",
+      "alternateName": [
+        "ARCLIMA",
+        "آرکلیما",
+        "BPSimulation.ir",
+        "BPSimulation"
+      ],
+      "url": "https://bpsimulation.ir/it/",
+      "logo": "https://bpsimulation.ir/assets/apple-touch-icon.png",
+      "image": "https://bpsimulation.ir/assets/images/og-cover.jpg",
+      "description": "Studio indipendente di simulazione delle prestazioni edilizie (BPS), progettazione BIM, LCA e architettura bioclimatica fondato a Bolzano da Hamed Sangin e Kiana Haghighatnejad Chobari. EnergyPlus, Ladybug Tools, Revit, One Click LCA e ricerca climatica.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bolzano",
+        "addressRegion": "Trentino-Alto Adige",
+        "addressCountry": "IT"
+      },
+      "areaServed": [
+        "Italy",
+        "Iran",
+        "European Union",
+        "Worldwide"
+      ],
+      "knowsLanguage": [
+        "en",
+        "fa",
+        "it"
+      ],
+      "founder": [
+        {
+          "@id": "https://bpsimulation.ir/#hamed-sangin"
+        },
+        {
+          "@id": "https://bpsimulation.ir/#kiana-haghighatnejad"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Fisica dell’edificio rigorosa, tradotta in architettura costruibile.",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Simulazione Prestazionale Edifici (BPS)",
+              "description": "Modellazione quantitativa di fabbisogno energetico, luce naturale, comfort termico e visivo, ventilazione naturale (CFD) e acustica per climi alpini, mediterranei e aridi."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Progettazione BIM e Coordinamento",
+              "description": "Progettazione architettonica e produzione BIM integrata che coniuga geometria parametrica, coordinamento architettonico-strutturale e gestione del Common Data Environment (CDE)."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "LCA, Rinnovabili (BIPV) e Microclima Urbano",
+              "description": "Strategie di decarbonizzazione che integrano carbonio incorporato e operativo, fotovoltaico integrato (BIPV), materiali a cambiamento di fase (PCM) e Nature-based Solutions (NbS)."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Formazione, Workshop e Consulenza Scientifica",
+              "description": "Percorsi formativi su misura per studi di architettura, società di ingegneria, università e ricercatori — trasformando strumenti complessi in flussi di lavoro operativi."
+            }
+          }
+        ]
+      },
+      "sameAs": [
+        "https://github.com/hamedsangin",
+        "https://www.food4rhino.com/en/app/bpsimulation-weather-file-tools",
+        "https://www.food4rhino.com/en/app/chameleonpcm",
+        "https://www.instagram.com/hamed.sangin/",
+        "https://t.me/sir_architect"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://bpsimulation.ir/#hamed-sangin",
+      "name": "Hamed Sangin",
+      "alternateName": "حامد سنگین",
+      "jobTitle": "Co-Founder, Building Performance Simulation & Urban Climate Researcher",
+      "url": "https://hamedsangin.cv/",
+      "worksFor": {
+        "@id": "https://bpsimulation.ir/#studio"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Politecnico di Torino"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Pisa"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Tehran University of Art"
+        }
+      ],
+      "sameAs": [
+        "https://hamedsangin.cv/",
+        "https://scholar.google.com/citations?user=AbOPpfAAAAAJ&hl=en",
+        "https://orcid.org/0000-0002-1446-2500",
+        "https://www.researchgate.net/profile/Hamed-Sangin",
+        "https://www.linkedin.com/in/hamedsangin",
+        "https://github.com/hamedsangin"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://bpsimulation.ir/#kiana-haghighatnejad",
+      "name": "Kiana Haghighatnejad Chobari",
+      "alternateName": "کیانا حقیقت‌نژاد چوبری",
+      "jobTitle": "Co-Founder, Architectural & BIM Designer, Building Energy & LCA Specialist",
+      "worksFor": {
+        "@id": "https://bpsimulation.ir/#studio"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Politecnico di Torino"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Tehran University of Art"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Guilan"
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/kiana-haghighat-nejad-/",
+        "https://scholar.google.com/citations?user=KO6U308AAAAJ&hl=en",
+        "https://orcid.org/0000-0002-3742-3539"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "BPSimulation Weather File Tools",
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "Windows, macOS (Rhino / Grasshopper)",
+      "url": "https://www.food4rhino.com/en/app/bpsimulation-weather-file-tools",
+      "author": {
+        "@id": "https://bpsimulation.ir/#hamed-sangin"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "ChameleonPCM",
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "Windows, macOS (Rhino / Grasshopper)",
+      "url": "https://www.food4rhino.com/en/app/chameleonpcm",
+      "author": {
+        "@id": "https://bpsimulation.ir/#hamed-sangin"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "ITMY — EnergyPlus Weather (EPW) Files for 74 Iranian Cities",
+      "description": "Open-access EnergyPlus Weather (EPW) climatic files for 74 cities across Iran sourced from BHRC data for energy modeling and building performance simulation.",
+      "url": "https://github.com/hamedsangin/ITMY",
+      "creator": {
+        "@id": "https://bpsimulation.ir/#hamed-sangin"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bpsimulation.ir/it/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quali servizi offre ARCLIMA (BPSimulation.ir)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Offriamo simulazione delle prestazioni edilizie (energia, luce naturale, comfort termico, CFD e acustica), progettazione e coordinamento BIM (Revit, Rhino, Grasshopper), Life Cycle Assessment (One Click LCA, EPD), analisi BIPV e Nature-based Solutions, oltre a workshop aziendali e consulenza per la ricerca."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Collaborate con studi in Italia, in Europa e all’estero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Entrambi i fondatori operano da Bolzano (Alto Adige) e lavorano correntemente in italiano, inglese e persiano, collaborando sia localmente sia da remoto con studi, imprese e università internazionali."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quali software e motori di simulazione utilizzate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Utilizziamo motori fisici e piattaforme BIM validati: EnergyPlus, Ladybug Tools, Honeybee, Radiance, DIALux evo, Eddy3D, Butterfly, ODEON, ENVI-met, One Click LCA, SimaPro, Revit, Rhino, Grasshopper, Wallacei, jEPlus, GIS e Python."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dove posso scaricare i plugin Grasshopper e i file climatici ITMY?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sono disponibili gratuitamente nella sezione Strumenti e Ricerca: il dataset ITMY (74 file EPW) è pubblicato su GitHub, mentre BPSimulation Weather File Tools e ChameleonPCM sono scaricabili gratuitamente su Food4Rhino."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Organizzate corsi personalizzati o tutoring accademico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Progettiamo corsi pratici per studi tecnici (BIM, Revit Insight, Ladybug/Honeybee, EnergyPlus, illuminotecnica) e percorsi di mentoring per tesi, pubblicazioni scientifiche e concorsi come Solar Decathlon."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="ARCLIMA — BPSimulation.ir">
+        <svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <rect width="64" height="64" rx="12" fill="currentColor" class="mark-bg"/>
+    <rect x="7" y="7" width="50" height="50" rx="7" stroke="#EAE4D9" stroke-opacity="0.3" stroke-width="1.5"/>
+    <path d="M16 36C16 27.1634 23.1634 20 32 20C40.8366 20 48 27.1634 48 36H16Z" class="mark-sun"/>
+    <rect x="14" y="38.5" width="36" height="3" rx="1.5" fill="#F6F3EE"/>
+    <rect x="19" y="44.5" width="26" height="2.5" rx="1.25" fill="#EAE4D9" fill-opacity="0.78"/>
+    <rect x="25" y="50" width="14" height="2.5" rx="1.25" fill="#EAE4D9" fill-opacity="0.5"/>
+  </svg>
+        <span class="brand-text">
+          <span class="brand-name">ARCLIMA</span>
+          <span class="brand-domain">BPSimulation.ir</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#services">Servizi</a>
+        <a href="#work">Strumenti e Ricerca</a>
+        <a href="#founders">Fondatori</a>
+        <a href="#channels">Canali</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#contact">Avvia un Progetto</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="navigation" aria-label="Language switcher">
+          <a class="lang-link" href="../" hreflang="en" lang="en">EN</a><a class="lang-link" href="../fa/" hreflang="fa" lang="fa">فارسی</a><a class="lang-link is-active" href="./" hreflang="it" lang="it" aria-current="page">IT</a>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambia tema chiaro o scuro" title="Cambia tema chiaro o scuro">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5V5M12 19v2.5M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2.5 12H5M19 12h2.5M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Apri menu di navigazione">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#services">Servizi</a>
+        <a href="#work">Strumenti e Ricerca</a>
+        <a href="#founders">Fondatori</a>
+        <a href="#channels">Canali</a>
+        <a href="#faq">FAQ</a>
+        <a class="drawer-cta" href="#contact">Avvia un Progetto</a>
+        <div class="drawer-langs" aria-label="Language switcher mobile">
+          <a class="lang-link" href="../" hreflang="en" lang="en">EN</a><a class="lang-link" href="../fa/" hreflang="fa" lang="fa">فارسی</a><a class="lang-link is-active" href="./" hreflang="it" lang="it" aria-current="page">IT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-copy">
+          <p class="eyebrow">BOLZANO, ITALIA &amp; CONSULENZA INTERNAZIONALE · BPSIMULATION.IR</p>
+          <h1 id="hero-heading">Architettura bioclimatica, guidata dalla simulazione e dall’ingegneria.</h1>
+          <p class="hero-lead">ARCLIMA è uno studio indipendente di simulazione prestazionale degli edifici (BPS), BIM e progettazione sostenibile co-fondato da Hamed Sangin e Kiana Haghighatnejad Chobari — dove ricerca scientifica Q1 e pratica progettuale si incontrano.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="hero-cta-primary" href="#contact">Parliamo del Progetto</a>
+            <a class="btn btn-secondary" id="hero-cta-secondary" href="#services">Scopri i Servizi</a>
+          </div>
+        </div>
+
+        <figure class="hero-visual">
+          <div class="hero-frame">
+            <picture>
+              <source srcset="../assets/images/hero-pavilion.webp" type="image/webp">
+              <img src="../assets/images/hero-pavilion.jpg" alt="Padiglione contemporaneo bioclimatico in legno, pietra travertino e brise-soleil in terracotta nella luce alpina" width="1344" height="756" fetchpriority="high" decoding="async">
+            </picture>
+          </div>
+          <figcaption class="hero-caption">
+            <span>Geometria solare, fisica dell’involucro e qualità materica — progettate a partire dal clima locale.</span>
+            <span class="coords">46.4983° N · 11.3548° E</span>
+          </figcaption>
+        </figure>
+
+        <div class="metrics-strip" aria-label="Studio credentials">
+          <div class="metric-cell">
+            <span class="metric-value">14+</span>
+            <span class="metric-label">Pubblicazioni Scientifiche Q1</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-value">74</span>
+            <span class="metric-label">Città nel Dataset Open EPW (ITMY)</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-value">2</span>
+            <span class="metric-label">Plugin Grasshopper su Food4Rhino</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-value">10+</span>
+            <span class="metric-label">Anni in BPS, BIM e Formazione</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">01 / COMPETENZE</p>
+          <h2 id="services-heading">Fisica dell’edificio rigorosa, tradotta in architettura costruibile.</h2>
+          <p class="section-lead">Dall’ottimizzazione preliminare dell’involucro al coordinamento BIM, fino alla valutazione LCA del ciclo di vita e alla formazione tecnica: ogni incarico unisce validazione scientifica e chiarezza progettuale.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="mono-index">01</span>
+              <h3>Simulazione Prestazionale Edifici (BPS)</h3>
+            </div>
+            <p class="service-summary">Modellazione quantitativa di fabbisogno energetico, luce naturale, comfort termico e visivo, ventilazione naturale (CFD) e acustica per climi alpini, mediterranei e aridi.</p>
+            <ul class="service-list">
+              <li>Modellazione energetica dinamica e strategie passive</li>
+              <li>Analisi illuminotecnica naturale, luce circadiana e abbagliamento</li>
+              <li>Fluidodinamica computazionale (CFD) e acustica ambientale</li>
+              <li>Ottimizzazione parametrica multi-obiettivo di facciate e schermature</li>
+            </ul>
+            <div class="tool-row" aria-label="Software and methods">
+              <span class="tool-chip">EnergyPlus</span><span class="tool-chip">Ladybug &amp; Honeybee</span><span class="tool-chip">Radiance</span><span class="tool-chip">DIALux evo</span><span class="tool-chip">Eddy3D / CFD</span><span class="tool-chip">Wallacei</span>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="mono-index">02</span>
+              <h3>Progettazione BIM e Coordinamento</h3>
+            </div>
+            <p class="service-summary">Progettazione architettonica e produzione BIM integrata che coniuga geometria parametrica, coordinamento architettonico-strutturale e gestione del Common Data Environment (CDE).</p>
+            <ul class="service-list">
+              <li>Modellazione BIM, coordinamento disciplinare e gestione CDE</li>
+              <li>Integrazione tra esigenze architettoniche e strutturali</li>
+              <li>Involucri parametrici e sistemi di schermatura solare</li>
+              <li>Visualizzazione immersiva VR/AR per revisioni di progetto</li>
+            </ul>
+            <div class="tool-row" aria-label="Software and methods">
+              <span class="tool-chip">Revit</span><span class="tool-chip">Rhino</span><span class="tool-chip">Grasshopper</span><span class="tool-chip">BIM / CDE</span><span class="tool-chip">Revit Insight</span><span class="tool-chip">VR / AR</span>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="mono-index">03</span>
+              <h3>LCA, Rinnovabili (BIPV) e Microclima Urbano</h3>
+            </div>
+            <p class="service-summary">Strategie di decarbonizzazione che integrano carbonio incorporato e operativo, fotovoltaico integrato (BIPV), materiali a cambiamento di fase (PCM) e Nature-based Solutions (NbS).</p>
+            <ul class="service-list">
+              <li>Life Cycle Assessment (LCA) dell’edificio e analisi EPD</li>
+              <li>Studi di producibilità e ombreggiamento BIPV in copertura e facciata</li>
+              <li>Microclima urbano, tetti verdi e mitigazione delle ondate di calore</li>
+              <li>Diagnostica GIS e telerilevamento delle isole di calore urbane (UHI)</li>
+            </ul>
+            <div class="tool-row" aria-label="Software and methods">
+              <span class="tool-chip">One Click LCA</span><span class="tool-chip">SimaPro</span><span class="tool-chip">ENVI-met</span><span class="tool-chip">QGIS</span><span class="tool-chip">Python / ML</span><span class="tool-chip">ChameleonPCM</span>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="mono-index">04</span>
+              <h3>Formazione, Workshop e Consulenza Scientifica</h3>
+            </div>
+            <p class="service-summary">Percorsi formativi su misura per studi di architettura, società di ingegneria, università e ricercatori — trasformando strumenti complessi in flussi di lavoro operativi.</p>
+            <ul class="service-list">
+              <li>Workshop pratici su Ladybug Tools, EnergyPlus e Revit Insight</li>
+              <li>Mentoring per tesi magistrali, dottorati e pubblicazioni Q1</li>
+              <li>Supporto metodologico per concorsi internazionali (es. Solar Decathlon)</li>
+              <li>Script personalizzati Grasshopper e pipeline di dati climatici</li>
+            </ul>
+            <div class="tool-row" aria-label="Software and methods">
+              <span class="tool-chip">Workshop Aziendali</span><span class="tool-chip">Docenza Universitaria</span><span class="tool-chip">Rigore Peer-Review</span><span class="tool-chip">Script Custom</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="studies-grid" aria-label="Architectural focus studies">
+          <figure class="study-figure reveal">
+            <div class="study-media">
+              <picture>
+                <source srcset="../assets/images/daylight-model.webp" type="image/webp">
+                <img src="../assets/images/daylight-model.jpg" alt="Calibrazione di mensole solari, luce diurna e microclima di corte prima della fase esecutiva." width="1000" height="750" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>
+              <span class="study-tag">LUCE NATURALE E FISICA TERMICA</span>
+              <p>Calibrazione di mensole solari, luce diurna e microclima di corte prima della fase esecutiva.</p>
+            </figcaption>
+          </figure>
+          <figure class="study-figure reveal">
+            <div class="study-media">
+              <picture>
+                <source srcset="../assets/images/bipv-facade.webp" type="image/webp">
+                <img src="../assets/images/bipv-facade.jpg" alt="Equilibrio tra generazione fotovoltaica integrata, schermatura passiva e verde architettonico." width="1000" height="750" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>
+              <span class="study-tag">BIPV E INVOLUCRI NATURE-BASED</span>
+              <p>Equilibrio tra generazione fotovoltaica integrata, schermatura passiva e verde architettonico.</p>
+            </figcaption>
+          </figure>
+          <figure class="study-figure reveal">
+            <div class="study-media">
+              <picture>
+                <source srcset="../assets/images/studio-materials.webp" type="image/webp">
+                <img src="../assets/images/studio-materials.jpg" alt="Connessione diretta tra selezione materica, dichiarazioni EPD e modelli BIM coordinati." width="1000" height="750" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>
+              <span class="study-tag">BIM E IMPATTO AMBIENTALE (LCA)</span>
+              <p>Connessione diretta tra selezione materica, dichiarazioni EPD e modelli BIM coordinati.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section class="section section-tinted" id="approach" aria-labelledby="approach-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">02 / METODOLOGIA</p>
+          <h2 id="approach-heading">Dal primo schizzo climatico alla prestazione verificata.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-num">01</span>
+            <h3>Analisi Climatica e Diagnostica</h3>
+            <p>Ogni incarico parte da file climatici locali (TMY/EPW), proiezioni climatiche future, geometria solare e vincoli progettuali per definire obiettivi misurabili.</p>
+          </article>
+          <article class="step-card reveal">
+            <span class="step-num">02</span>
+            <h3>Simulazione Iterativa e Ottimizzazione</h3>
+            <p>Valutiamo stratigrafie, rapporti vetrati, schermature, BIPV e NbS con motori fisici calibrati e ottimizzazione multi-obiettivo per rendere chiari i compromessi progettuali.</p>
+          </article>
+          <article class="step-card reveal">
+            <span class="step-num">03</span>
+            <h3>Elaborati Operativi e Trasferimento</h3>
+            <p>Consegniamo report grafici leggibili, modelli BIM e Grasshopper puliti e raccomandazioni progettuali pronte per committenti, iter autorizzativi o pubblicazione.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Tools, Research & Books -->
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="eyebrow">03 / STRUMENTI OPEN, RICERCA E LIBRI</p>
+            <h2 id="work-heading">Radicati in software aperti e ricerca peer-reviewed.</h2>
+            <p class="section-lead">La nostra attività professionale nasce direttamente dallo sviluppo di strumenti open-source, dataset climatici, articoli su riviste Q1 e volumi tecnici pubblicati.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects and research">
+            <button type="button" class="filter-btn is-active" id="filter-all" data-filter="all" aria-pressed="true">Tutto</button>
+          <button type="button" class="filter-btn" id="filter-tools" data-filter="tools" aria-pressed="false">Strumenti e Dati</button>
+          <button type="button" class="filter-btn" id="filter-research" data-filter="research" aria-pressed="false">Ricerca Q1</button>
+          <button type="button" class="filter-btn" id="filter-books" data-filter="books" aria-pressed="false">Libri</button>
+          </div>
+        </div>
+
+        <div class="work-grid" id="work-grid">
+          <article class="work-card reveal" data-category="tools">
+            <div class="work-meta">
+              <span class="work-badge">Plugin Grasshopper · Food4Rhino</span>
+              <span class="work-year">Open Tool</span>
+            </div>
+            <h3>BPSimulation Weather File Tools</h3>
+            <p>Plugin open-access per Grasshopper sviluppato sotto il progetto BPSimulation per analizzare, verificare e visualizzare file climatici EnergyPlus (EPW) dentro Rhino.</p>
+            <a class="text-link" href="https://www.food4rhino.com/en/app/bpsimulation-weather-file-tools" target="_blank" rel="noopener noreferrer">
+              <span>Apri su Food4Rhino</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="tools">
+            <div class="work-meta">
+              <span class="work-badge">Dataset Climatico Open · GitHub</span>
+              <span class="work-year">74 Città</span>
+            </div>
+            <h3>ITMY — File Climatici EPW per 74 Città dell’Iran</h3>
+            <p>Archivio pubblico di file climatici EnergyPlus (EPW) basati su dati BHRC, a supporto di simulazioni energetiche e illuminotecniche affidabili.</p>
+            <a class="text-link" href="https://github.com/hamedsangin/ITMY" target="_blank" rel="noopener noreferrer">
+              <span>Scarica su GitHub</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="tools">
+            <div class="work-meta">
+              <span class="work-badge">Plugin Grasshopper · Food4Rhino</span>
+              <span class="work-year">Open Tool</span>
+            </div>
+            <h3>ChameleonPCM</h3>
+            <p>Suite di componenti Grasshopper per integrare e simulare materiali a cambiamento di fase (PCM) negli involucri edilizi con EnergyPlus.</p>
+            <a class="text-link" href="https://www.food4rhino.com/en/app/chameleonpcm" target="_blank" rel="noopener noreferrer">
+              <span>Apri su Food4Rhino</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="tools">
+            <div class="work-meta">
+              <span class="work-badge">1° Posto · NOI Hackathon SFSCON</span>
+              <span class="work-year">2026</span>
+            </div>
+            <h3>Resilience Room (Agent-101)</h3>
+            <p>Vincitore della ACS Group Challenge al NOI Techpark di Bolzano: sistema decisionale multi-agente basato su AI e open data dell’Alto Adige per la gestione delle emergenze urbane.</p>
+            <a class="text-link" href="https://github.com/hamedsangin/agent-101-resilience-room" target="_blank" rel="noopener noreferrer">
+              <span>Esplora Progetto</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="research">
+            <div class="work-meta">
+              <span class="work-badge">Energy and Buildings (Q1)</span>
+              <span class="work-year">Studio Congiunto</span>
+            </div>
+            <h3>Prestazioni Energetiche BIPV in Edifici Alti (Caso Studio Teheran)</h3>
+            <p>Valutazione co-firmata del fotovoltaico integrato in facciata e copertura, analizzando produzione elettrica, apporti termici e ottimizzazione d’involucro.</p>
+            <a class="text-link" href="https://doi.org/10.1016/j.enbuild.2020.110707" target="_blank" rel="noopener noreferrer">
+              <span>Leggi Articolo (DOI)</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="research">
+            <div class="work-meta">
+              <span class="work-badge">Energy Reports (Q1)</span>
+              <span class="work-year">2026 · Congiunto</span>
+            </div>
+            <h3>Impatto dell’Isola di Calore Urbana (UHI) sull’Efficienza Fotovoltaica</h3>
+            <p>Ricerca congiunta sugli effetti microclimatici urbani sulla temperatura operativa e sul rendimento reale dei pannelli solari in contesti semi-aridi.</p>
+            <a class="text-link" href="https://doi.org/10.1016/j.egyr.2026.109044" target="_blank" rel="noopener noreferrer">
+              <span>Leggi Articolo (DOI)</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="research">
+            <div class="work-meta">
+              <span class="work-badge">Buildings (Q1)</span>
+              <span class="work-year">Studio Congiunto</span>
+            </div>
+            <h3>Ottimizzazione di Luce Naturale e Ventilazione nell’Involucro Edilizio</h3>
+            <p>Metodologia computazionale integrata per migliorare simultaneamente illuminazione diurna, comfort visivo e ventilazione naturale.</p>
+            <a class="text-link" href="https://doi.org/10.3390/buildings13112840" target="_blank" rel="noopener noreferrer">
+              <span>Leggi Articolo (DOI)</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="research">
+            <div class="work-meta">
+              <span class="work-badge">Building and Environment (Q1)</span>
+              <span class="work-year">2024</span>
+            </div>
+            <h3>Ottimizzazione Multi-Obiettivo Energia e Luce Naturale per Scuole</h3>
+            <p>Quadro di ottimizzazione multi-climatico per l’involucro scolastico, migliorando qualità luminosa e riduzione dei consumi annuali.</p>
+            <a class="text-link" href="https://doi.org/10.1016/j.buildenv.2024.111424" target="_blank" rel="noopener noreferrer">
+              <span>Leggi Articolo (DOI)</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="research">
+            <div class="work-meta">
+              <span class="work-badge">Energy Reports (Q1)</span>
+              <span class="work-year">2026</span>
+            </div>
+            <h3>Facciate Adattive Biomimetiche per Energia, Luce Naturale e Acqua</h3>
+            <p>Valutazione integrata di involucri adattivi bio-ispirati per bilanciare protezione solare, autonomia luminosa e gestione idrica in climi semi-aridi.</p>
+            <a class="text-link" href="https://doi.org/10.1016/j.egyr.2026.109591" target="_blank" rel="noopener noreferrer">
+              <span>Leggi Articolo (DOI)</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="books">
+            <div class="work-meta">
+              <span class="work-badge">Volume Co-firmato · Biblioteca Nazionale</span>
+              <span class="work-year">Libro Tecnico</span>
+            </div>
+            <h3>Review of Passive Design Strategies in Cooling and Heating</h3>
+            <p>Manuale architettonico dedicato a strategie passive di riscaldamento solare, raffrescamento naturale, inerzia termica e adattamento climatico.</p>
+            <a class="text-link" href="http://opac.nlai.ir/opac-prod/bibliographic/8689219" target="_blank" rel="noopener noreferrer">
+              <span>Scheda Bibliografica</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="books">
+            <div class="work-meta">
+              <span class="work-badge">Traduzione Tecnica · Fisica Edile</span>
+              <span class="work-year">Libro Tecnico</span>
+            </div>
+            <h3>Computational Fluid Dynamics in Building Design</h3>
+            <p>Traduzione tecnica inglese-persiano dedicata alle metodologie CFD per ventilazione, flussi termici e ingegneria del vento nell’architettura.</p>
+            <a class="text-link" href="http://opac.nlai.ir/opac-prod/bibliographic/8693142" target="_blank" rel="noopener noreferrer">
+              <span>Scheda Bibliografica</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="work-card reveal" data-category="books">
+            <div class="work-meta">
+              <span class="work-badge">Collana Tecnica · Tecnologie Immersive</span>
+              <span class="work-year">2 Volumi</span>
+            </div>
+            <h3>Guide in Sei Fasi alla Progettazione con VR e AR</h3>
+            <p>Due guide operative sull’uso della Realtà Virtuale e Aumentata nella comunicazione spaziale e nell’efficienza energetica lato utente.</p>
+            <a class="text-link" href="http://opac.nlai.ir/opac-prod/bibliographic/8900347" target="_blank" rel="noopener noreferrer">
+              <span>Scheda Bibliografica</span>
+              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founders Section (Exclusively Hamed Sangin & Kiana Haghighatnejad Chobari) -->
+    <section class="section section-tinted" id="founders" aria-labelledby="founders-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">04 / I FONDATORI</p>
+          <h2 id="founders-heading">Due discipline complementari, un unico studio.</h2>
+          <p class="section-lead">ARCLIMA (BPSimulation.ir) è guidato direttamente dai suoi due co-fondatori, unendo progettazione architettonica e BIM, esperienza strutturale, fisica dell’edificio e ricerca climatica tra Alto Adige e contesti internazionali.</p>
+        </div>
+
+        <div class="founders-grid">
+          <article class="founder-card reveal" id="founder-hamed">
+            <div class="founder-top">
+              <div class="founder-monogram" aria-hidden="true">HS</div>
+              <div class="founder-identity">
+                <h3>Hamed Sangin</h3>
+                <p class="founder-role">Co-Fondatore · Prestazioni Edilizie, Microclima Urbano &amp; BIM</p>
+                <span class="founder-loc">Bolzano, Italia</span>
+              </div>
+            </div>
+            <p class="founder-bio">Ricercatore interdisciplinare presso l’Istituto per le Energie Rinnovabili di Eurac Research a Bolzano e iscritto al Master Universitario di II livello in BIM all’Università di Pisa. Laureato magistrale in Ingegneria per l’Ambiente e il Territorio (Politecnico di Torino) e in Architettura Sostenibile (Tehran University of Art), con laurea in Ingegneria Civile.</p>
+            <ul class="founder-highlights">
+              <li>Trainee Researcher — Eurac Research (Nature-based Solutions e Microclima Urbano)</li>
+              <li>Selected Researcher — Google Antigravity for Science (2026–2027) e OpenAI Academic Researchers</li>
+              <li>H-index 9 su Google Scholar · Revisore per oltre 23 riviste internazionali Q1/Q2</li>
+              <li>Creatore di BPSimulation Weather File Tools, ChameleonPCM e del dataset ITMY</li>
+            </ul>
+            <div class="founder-links">
+              <a class="profile-link" href="https://hamedsangin.cv/" target="_blank" rel="noopener noreferrer"><span>CV Accademico</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://scholar.google.com/citations?user=AbOPpfAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><span>Google Scholar</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://www.linkedin.com/in/hamedsangin" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://github.com/hamedsangin" target="_blank" rel="noopener noreferrer"><span>GitHub</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://orcid.org/0000-0002-1446-2500" target="_blank" rel="noopener noreferrer"><span>ORCID</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </article>
+          <article class="founder-card reveal" id="founder-kiana">
+            <div class="founder-top">
+              <div class="founder-monogram" aria-hidden="true">KH</div>
+              <div class="founder-identity">
+                <h3>Kiana Haghighatnejad Chobari</h3>
+                <p class="founder-role">Co-Fondatrice · Architetto, BIM Designer &amp; Specialista Energia/LCA</p>
+                <span class="founder-loc">Bolzano, Italia</span>
+              </div>
+            </div>
+            <p class="founder-bio">Architectural &amp; BIM Designer presso Studio Sartori Piazzi srl a Bolzano, con precedente esperienza come Structural Designer &amp; Analyst presso MAD Ingegneria srl (Giovo) e Trainee Researcher a Eurac Research. Doppia laurea magistrale in Ingegneria per l’Ambiente e il Territorio (Politecnico di Torino) e Architettura Sostenibile (Tehran University of Art), oltre alla laurea in Architettura.</p>
+            <ul class="founder-highlights">
+              <li>Architectural &amp; BIM Designer — Studio Sartori Piazzi srl, Bolzano</li>
+              <li>Tesi Magistrale PoliTo su cambiamenti climatici e telerilevamento per la mitigazione UHI a Torino</li>
+              <li>Certificata One Click LCA ed EPD · Esperta in Revit, Rhino, Grasshopper ed EnergyPlus</li>
+              <li>Autrice su riviste Q1 (Energy &amp; Buildings, Energy Reports, Buildings) e docente BIM/BPS dal 2016</li>
+            </ul>
+            <div class="founder-links">
+              <a class="profile-link" href="https://www.linkedin.com/in/kiana-haghighat-nejad-/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://scholar.google.com/citations?user=KO6U308AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><span>Google Scholar</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://orcid.org/0000-0002-3742-3539" target="_blank" rel="noopener noreferrer"><span>ORCID</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="profile-link" href="https://webthesis.biblio.polito.it/32612/" target="_blank" rel="noopener noreferrer"><span>Tesi PoliTo</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ecosystem & Channels -->
+    <section class="section" id="channels" aria-labelledby="channels-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">05 / ECOSISTEMA E CANALI</p>
+          <h2 id="channels-heading">Dove pubblichiamo, sviluppiamo e condividiamo.</h2>
+          <p class="section-lead">BPSimulation.ir è il punto di incontro tra i nostri servizi professionali, i profili scientifici, gli strumenti open-source e i prossimi canali video e artistici.</p>
+        </div>
+
+        <div class="channels-grid">
+          <a class="channel-card is-live reveal" href="https://hamedsangin.cv/" target="_blank" rel="noopener noreferrer">
+            <span class="channel-tag">Portfolio Accademico</span>
+            <h3>hamedsangin.cv</h3>
+            <p>Curriculum accademico completo, elenco integrale delle pubblicazioni Q1, attività di peer-review e CV scaricabile.</p>
+            <span class="channel-cta"><span>Visita Portfolio</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a class="channel-card is-live reveal" href="https://github.com/hamedsangin" target="_blank" rel="noopener noreferrer">
+            <span class="channel-tag">Codice Open e Dati Climatici</span>
+            <h3>GitHub &amp; Food4Rhino</h3>
+            <p>Repository pubblici tra cui ITMY (74 file EPW), Agent-101 e plugin Grasshopper per simulazione ambientale.</p>
+            <span class="channel-cta"><span>Apri GitHub</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a class="channel-card is-live reveal" href="https://www.instagram.com/hamed.sangin/" target="_blank" rel="noopener noreferrer">
+            <span class="channel-tag">Aggiornamenti e Contatti</span>
+            <h3>Instagram &amp; Telegram</h3>
+            <p>Appunti di progetto, studi computazionali, disegni architettonici e contatto diretto.</p>
+            <span class="channel-cta"><span>@hamed.sangin</span><svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <div class="channel-card is-soon reveal" aria-label="Canale YouTube">
+            <span class="channel-tag">Video Tutorial · In Arrivo</span>
+            <h3>Canale YouTube</h3>
+            <p>Tutorial strutturati su Ladybug Tools, Honeybee, EnergyPlus, flussi BIM e progettazione bioclimatica.</p>
+            <span class="channel-status">Prossimamente</span>
+          </div>
+          <div class="channel-card is-soon reveal" aria-label="Pagina Artistica">
+            <span class="channel-tag">Archivio Visivo · In Arrivo</span>
+            <h3>Pagina Artistica</h3>
+            <p>Galleria curata di disegni architettonici, studi di luce, schizzi e ricerche visive personali.</p>
+            <span class="channel-status">Prossimamente</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-tinted" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-layout">
+        <div class="section-head">
+          <p class="eyebrow">06 / DOMANDE FREQUENTI</p>
+          <h2 id="faq-heading">Informazioni utili prima di iniziare.</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary id="faq-q-1">
+              <span>Quali servizi offre ARCLIMA (BPSimulation.ir)?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Offriamo simulazione delle prestazioni edilizie (energia, luce naturale, comfort termico, CFD e acustica), progettazione e coordinamento BIM (Revit, Rhino, Grasshopper), Life Cycle Assessment (One Click LCA, EPD), analisi BIPV e Nature-based Solutions, oltre a workshop aziendali e consulenza per la ricerca.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary id="faq-q-2">
+              <span>Collaborate con studi in Italia, in Europa e all’estero?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Sì. Entrambi i fondatori operano da Bolzano (Alto Adige) e lavorano correntemente in italiano, inglese e persiano, collaborando sia localmente sia da remoto con studi, imprese e università internazionali.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary id="faq-q-3">
+              <span>Quali software e motori di simulazione utilizzate?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Utilizziamo motori fisici e piattaforme BIM validati: EnergyPlus, Ladybug Tools, Honeybee, Radiance, DIALux evo, Eddy3D, Butterfly, ODEON, ENVI-met, One Click LCA, SimaPro, Revit, Rhino, Grasshopper, Wallacei, jEPlus, GIS e Python.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary id="faq-q-4">
+              <span>Dove posso scaricare i plugin Grasshopper e i file climatici ITMY?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Sono disponibili gratuitamente nella sezione Strumenti e Ricerca: il dataset ITMY (74 file EPW) è pubblicato su GitHub, mentre BPSimulation Weather File Tools e ChameleonPCM sono scaricabili gratuitamente su Food4Rhino.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary id="faq-q-5">
+              <span>Organizzate corsi personalizzati o tutoring accademico?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Sì. Progettiamo corsi pratici per studi tecnici (BIM, Revit Insight, Ladybug/Honeybee, EnergyPlus, illuminotecnica) e percorsi di mentoring per tesi, pubblicazioni scientifiche e concorsi come Solar Decathlon.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <p class="eyebrow">07 / CONTATTI</p>
+          <h2 id="contact-heading">Hai un edificio, una ricerca o un workshop in programma?</h2>
+          <p class="section-lead">Raccontaci in breve il progetto, il contesto climatico o le tempistiche. Rispondiamo direttamente noi fondatori.</p>
+
+          <div class="contact-blocks">
+            <div class="contact-block">
+              <span class="contact-kicker">Sede Operativa</span>
+              <p>Bolzano / Bozen, Alto Adige, Italia · Collaborazioni Remote Internazionali</p>
+            </div>
+
+            <div class="contact-block">
+              <span class="contact-kicker">Canali Diretti</span>
+              <div class="direct-actions">
+                <div class="email-reveal-row">
+                  <button type="button" class="reveal-email-btn" id="reveal-hamed-email" data-person="hamed">Mostra Email di Hamed</button>
+                </div>
+                <div class="email-reveal-row">
+                  <button type="button" class="reveal-email-btn" id="reveal-kiana-email" data-person="kiana">Mostra Email di Kiana</button>
+                </div>
+                <a class="telegram-link" id="contact-telegram" href="https://t.me/sir_architect" target="_blank" rel="noopener noreferrer">
+                  <span>Scrivi su Telegram (@sir_architect)</span>
+                  <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="brief-panel">
+          <h3>Prepara un Brief di Progetto</h3>
+          <p class="brief-note">Compone un’email pronta all’invio o ti permette di copiare il brief senza tracciamento.</p>
+
+          <form class="brief-form" id="project-brief-form" novalidate>
+            <div class="field">
+              <label for="brief-name">Nome o Studio</label>
+              <input id="brief-name" name="name" type="text" autocomplete="name" placeholder="es. Studio Bianchi / Marco Rossi" required>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="brief-topic">Tipologia di Richiesta</label>
+                <select id="brief-topic" name="topic">
+                  <option value="Simulazione Prestazionale (Energia / Luce Naturale / CFD)">Simulazione Prestazionale (Energia / Luce Naturale / CFD)</option>
+                <option value="Modellazione BIM e Coordinamento Architettonico">Modellazione BIM e Coordinamento Architettonico</option>
+                <option value="Life Cycle Assessment (LCA) / BIPV / Microclima Urbano">Life Cycle Assessment (LCA) / BIPV / Microclima Urbano</option>
+                <option value="Workshop, Formazione o Mentoring Accademico">Workshop, Formazione o Mentoring Accademico</option>
+                <option value="Collaborazione di Ricerca / Media / Altro">Collaborazione di Ricerca / Media / Altro</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="brief-recipient">Destinatario</label>
+                <select id="brief-recipient" name="recipient">
+                  <option value="both">Entrambi i Fondatori (Hamed &amp; Kiana)</option>
+                <option value="hamed">Hamed Sangin (BPS, Microclima, BIM, Strumenti)</option>
+                <option value="kiana">Kiana Haghighatnejad (Architettura, BIM, LCA, Energia)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="brief-message">Descrizione e Tempistiche</label>
+              <textarea id="brief-message" name="message" rows="4" placeholder="Tipologia edilizia, località/clima, obiettivi e scadenze..." required></textarea>
+            </div>
+
+            <div class="brief-actions">
+              <button type="submit" class="btn btn-primary" id="brief-submit-email">Apri nell’App Email</button>
+              <button type="button" class="btn btn-secondary" id="brief-copy-btn">Copia Testo Brief</button>
+            </div>
+            <p class="brief-feedback" id="brief-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <rect width="64" height="64" rx="12" fill="currentColor" class="mark-bg"/>
+    <rect x="7" y="7" width="50" height="50" rx="7" stroke="#EAE4D9" stroke-opacity="0.3" stroke-width="1.5"/>
+    <path d="M16 36C16 27.1634 23.1634 20 32 20C40.8366 20 48 27.1634 48 36H16Z" class="mark-sun"/>
+    <rect x="14" y="38.5" width="36" height="3" rx="1.5" fill="#F6F3EE"/>
+    <rect x="19" y="44.5" width="26" height="2.5" rx="1.25" fill="#EAE4D9" fill-opacity="0.78"/>
+    <rect x="25" y="50" width="14" height="2.5" rx="1.25" fill="#EAE4D9" fill-opacity="0.5"/>
+  </svg>
+          <span class="brand-text">
+            <span class="brand-name">ARCLIMA</span>
+            <span class="brand-domain">BPSimulation.ir</span>
+          </span>
+        </div>
+        <p class="footer-tagline">Architettura bioclimatica, simulazione prestazionale, BIM e LCA — co-fondato da Hamed Sangin &amp; Kiana Haghighatnejad Chobari.</p>
+      </div>
+
+      <div class="footer-right">
+        <div class="footer-nav">
+          <a href="#services">Servizi</a>
+          <a href="#work">Strumenti e Ricerca</a>
+          <a href="#founders">Fondatori</a>
+          <a href="#channels">Canali</a>
+          <a href="#contact">Avvia un Progetto</a>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 ARCLIMA · BPSimulation.ir</span>
+          <div class="footer-langs"><a class="lang-link" href="../" hreflang="en" lang="en">EN</a><a class="lang-link" href="../fa/" hreflang="fa" lang="fa">فارسی</a><a class="lang-link is-active" href="./" hreflang="it" lang="it" aria-current="page">IT</a></div>
+          <a class="back-top" href="#top">Torna in alto ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script id="site-config" type="application/json">{"lang":"it","hamed":[104,97,109,101,100,46,115,97,110,103,105,110,64,103,109,97,105,108,46,99,111,109],"kiana":[107,105,97,110,97,46,104,97,103,104,105,103,104,97,116,110,101,106,97,100,64,103,109,97,105,108,46,99,111,109],"copyLabel":"Copia","copiedLabel":"Copiato!","briefCopiedMsg":"Brief copiato negli appunti."}</script>
+  <script src="../app.js" defer></script>
+</body>
+</html>

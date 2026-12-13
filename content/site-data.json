@@ -1,0 +1,1291 @@
+{
+  "meta": {
+    "domain": "bpsimulation.ir",
+    "baseUrl": "https://bpsimulation.ir",
+    "brandLatin": "ARCLIMA",
+    "brandPersian": "آرکلیما",
+    "domainLabel": "BPSimulation.ir",
+    "year": "2026",
+    "coordinates": "46.4983° N · 11.3548° E",
+    "ogImage": "https://bpsimulation.ir/assets/images/og-cover.jpg",
+    "contact": {
+      "hamedEmailCodes": [104, 97, 109, 101, 100, 46, 115, 97, 110, 103, 105, 110, 64, 103, 109, 97, 105, 108, 46, 99, 111, 109],
+      "kianaEmailCodes": [107, 105, 97, 110, 97, 46, 104, 97, 103, 104, 105, 103, 104, 97, 116, 110, 101, 106, 97, 100, 64, 103, 109, 97, 105, 108, 46, 99, 111, 109],
+      "telegramUrl": "https://t.me/sir_architect",
+      "telegramHandle": "@sir_architect",
+      "instagramUrl": "https://www.instagram.com/hamed.sangin/",
+      "instagramHandle": "@hamed.sangin",
+      "githubUrl": "https://github.com/hamedsangin",
+      "food4rhinoToolsUrl": "https://www.food4rhino.com/en/app/bpsimulation-weather-file-tools",
+      "food4rhinoPcmUrl": "https://www.food4rhino.com/en/app/chameleonpcm",
+      "hamedCvUrl": "https://hamedsangin.cv/",
+      "youtubeUrl": "",
+      "artPageUrl": ""
+    }
+  },
+  "languages": {
+    "en": {
+      "code": "en",
+      "dir": "ltr",
+      "path": "/",
+      "canonical": "https://bpsimulation.ir/",
+      "ogLocale": "en_US",
+      "label": "EN",
+      "nativeName": "English",
+      "seo": {
+        "title": "ARCLIMA (BPSimulation.ir) — Building Performance Simulation, BIM & Climate Architecture",
+        "description": "Independent building performance simulation (BPS), BIM, LCA, and climate-responsive architecture studio co-founded by Hamed Sangin and Kiana Haghighatnejad Chobari in Bolzano, Italy. EnergyPlus, Ladybug Tools, Revit, One Click LCA, and open climate tools.",
+        "keywords": "Building Performance Simulation, BPS, BPSimulation, ARCLIMA, Hamed Sangin, Kiana Haghighatnejad Chobari, EnergyPlus, Ladybug Tools, Honeybee, Radiance, BIM Consulting, One Click LCA, BIPV, Nature-based Solutions, Iran EPW Weather Files, ITMY, Grasshopper Plugins, Bolzano Architecture"
+      },
+      "nav": {
+        "skip": "Skip to main content",
+        "services": "Services",
+        "work": "Tools & Research",
+        "founders": "Founders",
+        "channels": "Channels",
+        "faq": "FAQ",
+        "contact": "Start a Project",
+        "menuOpen": "Open navigation menu",
+        "menuClose": "Close navigation menu",
+        "themeToggle": "Toggle color theme"
+      },
+      "hero": {
+        "eyebrow": "BOLZANO, ITALY & REMOTE WORLDWIDE · BPSIMULATION.IR",
+        "title": "Climate-responsive architecture, engineered through simulation.",
+        "subtitle": "ARCLIMA is an independent building performance simulation, BIM, and sustainable design practice co-founded by Hamed Sangin and Kiana Haghighatnejad Chobari — bridging peer-reviewed building science with practical architectural delivery.",
+        "ctaPrimary": "Discuss a Project",
+        "ctaSecondary": "Explore Capabilities",
+        "imageAlt": "Contemporary timber, travertine stone, and terracotta louver pavilion in alpine-Mediterranean afternoon light",
+        "imageCaption": "Solar geometry, envelope performance, and material tactility — designed from first climate principles.",
+        "metrics": [
+          { "value": "14+", "label": "Q1 & Peer-Reviewed Publications" },
+          { "value": "74", "label": "Iranian Cities in Open ITMY Dataset" },
+          { "value": "2", "label": "Open Grasshopper Plugins on Food4Rhino" },
+          { "value": "10+", "label": "Years of BPS, BIM & Academic Teaching" }
+        ]
+      },
+      "services": {
+        "eyebrow": "01 / CAPABILITIES",
+        "title": "Rigorous building science, translated into buildable architecture.",
+        "lead": "Whether optimizing an early-stage façade, coordinating a BIM workflow, assessing whole-life carbon, or training a design team, every engagement is grounded in validated physics and clear visual reporting.",
+        "items": [
+          {
+            "num": "01",
+            "title": "Building Performance Simulation (BPS)",
+            "summary": "Quantitative modeling of building energy demand, natural daylighting, glare, thermal comfort, natural ventilation, and indoor acoustics across arid, temperate, and alpine climates.",
+            "deliverables": [
+              "Whole-building energy modeling & passive strategy optimization",
+              "Daylighting, circadian lighting & visual comfort analysis",
+              "Airflow, wind comfort (CFD) & acoustic room evaluation",
+              "Multi-objective parametric façade & shading optimization"
+            ],
+            "tools": ["EnergyPlus", "Ladybug & Honeybee", "Radiance", "DIALux evo", "Eddy3D / CFD", "Wallacei"]
+          },
+          {
+            "num": "02",
+            "title": "BIM, Parametric & Structural Coordination",
+            "summary": "Integrated architectural design and BIM production combining computational geometry with real-world constructability, structural alignment, and Common Data Environment (CDE) workflows.",
+            "deliverables": [
+              "BIM modeling, coordination & CDE workflow setup",
+              "Architectural–structural design alignment & documentation",
+              "Parametric envelope geometry & responsive louver systems",
+              "Interactive VR/AR spatial visualization for design reviews"
+            ],
+            "tools": ["Revit", "Rhino", "Grasshopper", "BIM / CDE", "Revit Insight", "VR / AR"]
+          },
+          {
+            "num": "03",
+            "title": "LCA, Renewable Integration & Urban Climate",
+            "summary": "Decarbonization strategies spanning embodied and operational carbon, Building-Integrated Photovoltaics (BIPV), Phase Change Materials (PCM), and Nature-based Solutions (NbS).",
+            "deliverables": [
+              "Whole-building Life Cycle Assessment (LCA) & EPD analysis",
+              "Rooftop & façade BIPV energy-yield and shading studies",
+              "Urban microclimate, heatwave mitigation & green-roof modeling",
+              "GIS & remote-sensing Urban Heat Island (UHI) diagnostics"
+            ],
+            "tools": ["One Click LCA", "SimaPro", "ENVI-met", "QGIS", "Python / ML", "ChameleonPCM"]
+          },
+          {
+            "num": "04",
+            "title": "Education, Workshops & Research Consulting",
+            "summary": "Tailored instruction for architecture studios, engineering firms, universities, and graduate researchers — turning complex simulation engines into repeatable studio workflows.",
+            "deliverables": [
+              "Custom workshops in Ladybug Tools, EnergyPlus & Revit Insight",
+              "Graduate thesis, publication & optimization framework mentoring",
+              "Competition advising (Solar Decathlon & international briefs)",
+              "Custom Grasshopper scripts & automated climate data pipelines"
+            ],
+            "tools": ["Private Training", "University Lectures", "Peer-Review Rigor", "Custom Scripts"]
+          }
+        ],
+        "visuals": [
+          {
+            "src": "daylight-model",
+            "tag": "DAYLIGHT & THERMAL PHYSICS",
+            "caption": "Parametric daylighting, light-shelf calibration, and courtyard microclimate testing before construction begins."
+          },
+          {
+            "src": "bipv-facade",
+            "tag": "BIPV & NATURE-BASED ENVELOPES",
+            "caption": "Balancing photovoltaic generation, passive solar shading, and vegetated envelopes against urban heatwaves."
+          },
+          {
+            "src": "studio-materials",
+            "tag": "BIM & MATERIAL CARBON (LCA)",
+            "caption": "Connecting physical envelope materials, EPD carbon budgets, and coordinated architectural BIM models."
+          }
+        ]
+      },
+      "approach": {
+        "eyebrow": "02 / METHODOLOGY",
+        "title": "How we work from first sketch to validated performance.",
+        "steps": [
+          {
+            "num": "01",
+            "title": "Climate & Baseline Diagnostics",
+            "text": "Every site starts with local weather files (TMY/EPW), future climate projections, solar geometry, and project constraints — establishing clear performance targets before modeling."
+          },
+          {
+            "num": "02",
+            "title": "Iterative Simulation & Optimization",
+            "text": "We test envelope assemblies, glazing ratios, shading devices, BIPV, and NbS using calibrated physics engines and multi-objective algorithms to expose real design trade-offs."
+          },
+          {
+            "num": "03",
+            "title": "Actionable Drawings, Models & Transfer",
+            "text": "Instead of opaque spreadsheets, you receive executive visual reports, clean BIM/Grasshopper models, and clear design recommendations ready for clients, permits, or publication."
+          }
+        ]
+      },
+      "work": {
+        "eyebrow": "03 / OPEN TOOLS, RESEARCH & BOOKS",
+        "title": "Built on open tools and peer-reviewed evidence.",
+        "lead": "Our consulting practice grows directly out of open-source software, national climate datasets, Q1 scientific publications, and published technical books.",
+        "filters": [
+          { "id": "all", "label": "All Work" },
+          { "id": "tools", "label": "Open Tools & Data" },
+          { "id": "research", "label": "Q1 Research" },
+          { "id": "books", "label": "Books" }
+        ],
+        "items": [
+          {
+            "category": "tools",
+            "badge": "Grasshopper Plugin · Food4Rhino",
+            "year": "Open Tool",
+            "title": "BPSimulation Weather File Tools",
+            "description": "Open-access Grasshopper plugin developed under BPSimulation for processing, auditing, and visualizing EnergyPlus Weather (EPW) files directly inside Rhino parametric workflows.",
+            "linkLabel": "View on Food4Rhino",
+            "url": "https://www.food4rhino.com/en/app/bpsimulation-weather-file-tools"
+          },
+          {
+            "category": "tools",
+            "badge": "Open Climate Dataset · GitHub",
+            "year": "74 Cities",
+            "title": "ITMY — Iran EnergyPlus Weather (EPW) Files",
+            "description": "Publicly accessible collection of EnergyPlus Weather (EPW) files covering 74 Iranian cities sourced from BHRC data, supporting reliable energy and daylight modeling across Iran's climates.",
+            "linkLabel": "Download on GitHub",
+            "url": "https://github.com/hamedsangin/ITMY"
+          },
+          {
+            "category": "tools",
+            "badge": "Grasshopper Plugin · Food4Rhino",
+            "year": "Open Tool",
+            "title": "ChameleonPCM",
+            "description": "Specialized Grasshopper component suite enabling dynamic Phase Change Material (PCM) envelope integration and climate-responsive thermal mass analysis in EnergyPlus.",
+            "linkLabel": "View on Food4Rhino",
+            "url": "https://www.food4rhino.com/en/app/chameleonpcm"
+          },
+          {
+            "category": "tools",
+            "badge": "1st Place · NOI Hackathon SFSCON",
+            "year": "2026",
+            "title": "Resilience Room (Agent-101)",
+            "description": "Winner of the ACS Group Challenge at NOI Techpark, Bolzano — an AI-powered multi-agent decision-support system for urban emergency and heatwave management using live South Tyrol open data.",
+            "linkLabel": "Explore Project",
+            "url": "https://github.com/hamedsangin/agent-101-resilience-room"
+          },
+          {
+            "category": "research",
+            "badge": "Energy and Buildings (Q1)",
+            "year": "Joint Paper",
+            "title": "BIPV Performance in High-Rise Buildings (Tehran Case Study)",
+            "description": "Co-authored evaluation of Building-Integrated Photovoltaics across high-rise façades and rooftops, quantifying electricity generation, envelope heat gain, and design optimization.",
+            "linkLabel": "Read Paper (DOI)",
+            "url": "https://doi.org/10.1016/j.enbuild.2020.110707"
+          },
+          {
+            "category": "research",
+            "badge": "Energy Reports (Q1)",
+            "year": "2026 · Joint",
+            "title": "Urban Heat Island (UHI) Impact on Photovoltaic Panel Efficiency",
+            "description": "Joint study coupling urban microclimate thermal effects with PV operating temperatures to reveal real-world efficiency penalties in dense semi-arid urban fabric.",
+            "linkLabel": "Read Paper (DOI)",
+            "url": "https://doi.org/10.1016/j.egyr.2026.109044"
+          },
+          {
+            "category": "research",
+            "badge": "Buildings (Q1)",
+            "year": "Joint Paper",
+            "title": "Optimizing Daylight and Ventilation Performance via Envelope Design",
+            "description": "Integrated computational design methodology simultaneously improving natural illuminance, visual comfort, and cross-ventilation airflow across building envelope configurations.",
+            "linkLabel": "Read Paper (DOI)",
+            "url": "https://doi.org/10.3390/buildings13112840"
+          },
+          {
+            "category": "research",
+            "badge": "Building and Environment (Q1)",
+            "year": "2024",
+            "title": "Multi-Objective Energy & Daylight Optimization for School Envelopes",
+            "description": "Cross-climate optimization framework spanning desert, semi-arid, and Mediterranean climates of Iran to improve classroom daylight quality while cutting annual energy demand.",
+            "linkLabel": "Read Paper (DOI)",
+            "url": "https://doi.org/10.1016/j.buildenv.2024.111424"
+          },
+          {
+            "category": "research",
+            "badge": "Energy Reports (Q1)",
+            "year": "2026",
+            "title": "Biomimetic Adaptive Façades for Energy, Daylight & Water Performance",
+            "description": "Integrated assessment of bio-inspired adaptive building envelopes balancing solar protection, daylight autonomy, and atmospheric water-responsive performance in semi-arid regions.",
+            "linkLabel": "Read Paper (DOI)",
+            "url": "https://doi.org/10.1016/j.egyr.2026.109591"
+          },
+          {
+            "category": "books",
+            "badge": "Authored Book · National Library of Iran",
+            "year": "Joint Book",
+            "title": "Review of Passive Design Strategies in Cooling and Heating",
+            "description": "Co-authored architectural reference examining passive solar heating, natural ventilation, thermal mass, and vernacular climate adaptation strategies.",
+            "linkLabel": "Bibliographic Record",
+            "url": "http://opac.nlai.ir/opac-prod/bibliographic/8689219"
+          },
+          {
+            "category": "books",
+            "badge": "Persian Translation · Building Science",
+            "year": "Joint Book",
+            "title": "Computational Fluid Dynamics in Building Design",
+            "description": "Joint English-to-Persian technical translation bringing practical CFD airflow, thermal plume, and wind-engineering methodologies to Persian-speaking architects and engineers.",
+            "linkLabel": "Bibliographic Record",
+            "url": "http://opac.nlai.ir/opac-prod/bibliographic/8693142"
+          },
+          {
+            "category": "books",
+            "badge": "Authored Series · Immersive Design",
+            "year": "2 Volumes",
+            "title": "Six-Step Guides to Designing with Virtual & Augmented Reality",
+            "description": "Two practical architectural handbooks detailing how VR and AR workflows enhance spatial communication, occupant feedback, and energy-conscious building operation.",
+            "linkLabel": "Bibliographic Record",
+            "url": "http://opac.nlai.ir/opac-prod/bibliographic/8900347"
+          }
+        ]
+      },
+      "founders": {
+        "eyebrow": "04 / THE FOUNDERS",
+        "title": "Two disciplines, one shared studio.",
+        "lead": "ARCLIMA (BPSimulation.ir) is led directly by its two co-founders — combining architectural & BIM practice, structural awareness, building energy physics, and climate research across Europe and Iran.",
+        "people": [
+          {
+            "id": "hamed",
+            "initials": "HS",
+            "name": "Hamed Sangin",
+            "role": "Co-Founder · Building Performance, Urban Climate & BIM",
+            "location": "Bolzano, Italy",
+            "bio": "Interdisciplinary researcher and building-science specialist at Eurac Research’s Institute for Renewable Energy, pursuing a Second-Level University Master’s in BIM at the University of Pisa. Holds dual M.Sc. degrees in Environmental & Land Engineering (Politecnico di Torino) and Sustainable Architecture (Tehran University of Art), plus a B.Sc. in Civil Engineering.",
+            "highlights": [
+              "Trainee Researcher — Eurac Research (Nature-based Solutions & Urban Microclimate)",
+              "Selected Researcher — Google Antigravity for Science (2026–2027) & OpenAI Academic Researchers",
+              "Google Scholar H-index 9 · Peer Reviewer for 23+ Q1/Q2 international journals",
+              "Creator of BPSimulation Weather File Tools, ChameleonPCM & Iran 74-City ITMY Dataset"
+            ],
+            "links": [
+              { "label": "Academic CV", "url": "https://hamedsangin.cv/" },
+              { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=AbOPpfAAAAAJ&hl=en" },
+              { "label": "LinkedIn", "url": "https://www.linkedin.com/in/hamedsangin" },
+              { "label": "GitHub", "url": "https://github.com/hamedsangin" },
+              { "label": "ORCID", "url": "https://orcid.org/0000-0002-1446-2500" }
+            ]
+          },
+          {
+            "id": "kiana",
+            "initials": "KH",
+            "name": "Kiana Haghighatnejad Chobari",
+            "role": "Co-Founder · Architectural Designer, BIM & Energy Specialist",
+            "location": "Bolzano, Italy",
+            "bio": "Architectural & BIM Designer at Studio Sartori Piazzi srl in Bolzano, with prior experience as a Structural Designer & Analyst at MAD Ingegneria srl and Trainee Researcher at Eurac Research. Holds dual M.Sc. degrees in Environmental & Land Engineering (Politecnico di Torino) and Sustainable Architecture (Tehran University of Art), plus a B.Sc. in Architecture.",
+            "highlights": [
+              "Architectural & BIM Designer — Studio Sartori Piazzi srl, Bolzano, Italy",
+              "M.Sc. Research on Climate Change & Remote Sensing for Urban Heat Island Mitigation (PoliTo)",
+              "One Click LCA & EPD Certified · Experienced in Revit, Rhino, Grasshopper & EnergyPlus",
+              "Q1 Journal Author (Energy & Buildings, Energy Reports, Buildings) & BIM/BPS Instructor since 2016"
+            ],
+            "links": [
+              { "label": "LinkedIn", "url": "https://www.linkedin.com/in/kiana-haghighat-nejad-/" },
+              { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=KO6U308AAAAJ&hl=en" },
+              { "label": "ORCID", "url": "https://orcid.org/0000-0002-3742-3539" },
+              { "label": "PoliTo Thesis", "url": "https://webthesis.biblio.polito.it/32612/" }
+            ]
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "05 / ECOSYSTEM & CHANNELS",
+        "title": "Where we publish, build, and share.",
+        "lead": "BPSimulation.ir serves as our central hub connecting our consulting work, academic profiles, open tools, and upcoming educational video and visual-art platforms.",
+        "cards": [
+          {
+            "kind": "live",
+            "tag": "Academic Portfolio",
+            "title": "hamedsangin.cv",
+            "description": "Full academic curriculum vitae, complete Q1 publication list, peer-review record, and research CV downloads.",
+            "cta": "Visit Portfolio",
+            "url": "https://hamedsangin.cv/"
+          },
+          {
+            "kind": "live",
+            "tag": "Open Code & Weather Data",
+            "title": "GitHub & Food4Rhino",
+            "description": "Open-source repositories including ITMY (74 Iranian EPW weather files), Agent-101, and Grasshopper plugins.",
+            "cta": "Open GitHub",
+            "url": "https://github.com/hamedsangin"
+          },
+          {
+            "kind": "live",
+            "tag": "Community & Direct Updates",
+            "title": "Instagram & Telegram",
+            "description": "Follow project notes, architectural sketches, computational workflows, and direct inquiries.",
+            "cta": "@hamed.sangin",
+            "url": "https://www.instagram.com/hamed.sangin/"
+          },
+          {
+            "kind": "soon",
+            "slot": "youtube",
+            "tag": "Video Tutorials · Launching Soon",
+            "title": "YouTube Channel",
+            "description": "Structured Persian & English video tutorials covering Ladybug Tools, Honeybee, EnergyPlus, BIM workflows, and climate design.",
+            "cta": "Coming Soon",
+            "url": ""
+          },
+          {
+            "kind": "soon",
+            "slot": "art",
+            "tag": "Visual Archive · Launching Soon",
+            "title": "Art & Sketching Page",
+            "description": "Curated gallery of architectural drawings, light studies, conceptual illustrations, and personal visual explorations.",
+            "cta": "Coming Soon",
+            "url": ""
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "06 / FREQUENTLY ASKED QUESTIONS",
+        "title": "Common questions before we start.",
+        "items": [
+          {
+            "q": "What services does ARCLIMA (BPSimulation.ir) provide?",
+            "a": "We provide Building Performance Simulation (energy, daylight, thermal comfort, CFD airflow, acoustics), architectural and BIM modeling/coordination (Revit, Rhino, Grasshopper), Life Cycle Assessment (One Click LCA, EPD), BIPV and Nature-based Solutions analysis, as well as tailored training workshops and academic research mentoring."
+          },
+          {
+            "q": "Do you collaborate with clients in both Iran and Europe?",
+            "a": "Yes. Both co-founders are based in Bolzano, Italy and work fluently in English, Persian, and Italian. We collaborate remotely with architecture offices, engineering consultants, developers, and universities across Italy, Europe, Iran, and worldwide."
+          },
+          {
+            "q": "Which simulation tools and workflows do you use?",
+            "a": "Our workflow uses industry-validated physics engines and BIM platforms: EnergyPlus, Ladybug Tools, Honeybee, Radiance, DIALux evo, Eddy3D, Butterfly, ODEON, ENVI-met, One Click LCA, SimaPro, Revit, Rhino, Grasshopper, Wallacei, jEPlus, GIS, and Python."
+          },
+          {
+            "q": "Where can I download the Iran EPW weather files (ITMY) and Grasshopper plugins?",
+            "a": "Both are freely available under our Tools & Research section: the ITMY repository on GitHub hosts EnergyPlus Weather (EPW) files for 74 Iranian cities, and our BPSimulation Weather File Tools and ChameleonPCM plugins are published free on Food4Rhino."
+          },
+          {
+            "q": "Can we book private team training or academic thesis supervision?",
+            "a": "Yes. We offer custom training for studio teams (BIM, Revit Insight, Ladybug/Honeybee, EnergyPlus, daylighting) and structured methodological mentoring for M.Sc./Ph.D. researchers and international design competitions such as Solar Decathlon."
+          }
+        ]
+      },
+      "contact": {
+        "eyebrow": "07 / GET IN TOUCH",
+        "title": "Have a building, research question, or workshop in mind?",
+        "lead": "Tell us briefly about your project scope, climate location, or timeline. We respond directly — no account managers or automated queues.",
+        "locationLabel": "Studio Base",
+        "locationValue": "Bolzano / Bozen, South Tyrol, Italy · Remote Worldwide & Iran",
+        "directLabel": "Direct Channels",
+        "revealHamed": "Reveal Hamed’s Email",
+        "revealKiana": "Reveal Kiana’s Email",
+        "copyBtn": "Copy",
+        "copied": "Copied!",
+        "telegramCta": "Message on Telegram (@sir_architect)",
+        "form": {
+          "heading": "Compose a Project Brief",
+          "note": "Generates a pre-filled email or lets you copy a structured brief — zero tracking, instant send.",
+          "nameLabel": "Your Name",
+          "namePlaceholder": "e.g., Sara Ahmadi / Studio Rossi",
+          "topicLabel": "Inquiry Type",
+          "topics": [
+            "Building Performance Simulation (Energy / Daylight / CFD)",
+            "BIM Modeling & Architectural Coordination",
+            "Life Cycle Assessment (LCA) / BIPV / Urban Climate",
+            "Workshop, Training or Academic Mentoring",
+            "Research Collaboration / Media / Other"
+          ],
+          "recipientLabel": "Send To",
+          "recipients": [
+            { "id": "both", "label": "Both Founders (Hamed & Kiana)" },
+            { "id": "hamed", "label": "Hamed Sangin (BPS, Urban Climate, BIM, Tools)" },
+            { "id": "kiana", "label": "Kiana Haghighatnejad (Architecture, BIM, LCA, Energy)" }
+          ],
+          "messageLabel": "Project Scope & Timeline",
+          "messagePlaceholder": "Building type, location/climate, software or goals, and target deadline...",
+          "submitEmail": "Open in Email App",
+          "copyBrief": "Copy Brief Text",
+          "copiedMsg": "Project brief copied to clipboard."
+        }
+      },
+      "footer": {
+        "tagline": "Climate-responsive architecture, building performance simulation, BIM & LCA — co-founded by Hamed Sangin & Kiana Haghighatnejad Chobari.",
+        "rights": "ARCLIMA · BPSimulation.ir",
+        "backToTop": "Back to top"
+      }
+    },
+    "fa": {
+      "code": "fa",
+      "dir": "rtl",
+      "path": "/fa/",
+      "canonical": "https://bpsimulation.ir/fa/",
+      "ogLocale": "fa_IR",
+      "label": "فارسی",
+      "nativeName": "فارسی",
+      "seo": {
+        "title": "آرکلیما (BPSimulation.ir) — شبیه‌سازی عملکرد ساختمان، BIM و معماری اقلیمی",
+        "description": "استودیو تخصصی شبیه‌سازی عملکرد ساختمان (BPS)، مدل‌سازی اطلاعات ساختمان (BIM)، ارزیابی چرخه حیات (LCA) و معماری اقلیمی با بنیان‌گذاری حامد سنگین و کیانا حقیقت‌نژاد چوبری. مشاوره پروژه، آموزش تخصصی، پلاگین‌های گرس‌هاپر و فایل‌های آب‌وهوایی EPW ایران.",
+        "keywords": "شبیه‌سازی عملکرد ساختمان, شبیه‌سازی انرژی ساختمان, فایل آب و هوایی EPW ایران, ITMY, آموزش Ladybug Honeybee, آموزش EnergyPlus, مدل‌سازی اطلاعات ساختمان BIM, ارزیابی چرخه حیات LCA, معماری اقلیمی, حامد سنگین, کیانا حقیقت نژاد چوبری, آرکلیما, BPSimulation"
+      },
+      "nav": {
+        "skip": "رفتن به محتوای اصلی",
+        "services": "خدمات",
+        "work": "ابزارها و پژوهش‌ها",
+        "founders": "بنیان‌گذاران",
+        "channels": "شبکه‌ها و مسیرها",
+        "faq": "پرسش‌ها",
+        "contact": "شروع همکاری",
+        "menuOpen": "باز کردن منو",
+        "menuClose": "بستن منو",
+        "themeToggle": "تغییر تم روشن و تیره"
+      },
+      "hero": {
+        "eyebrow": "بولزانو، ایتالیا و همکاری بین‌المللی · BPSIMULATION.IR",
+        "title": "معماری اقلیمی و مهندسی عملکرد ساختمان، مبتنی بر شبیه‌سازی و داده.",
+        "subtitle": "«آرکلیما» استودیوی مستقل شبیه‌سازی عملکرد ساختمان (BPS)، مدل‌سازی BIM و طراحی پایدار با بنیان‌گذاری حامد سنگین و کیانا حقیقت‌نژاد چوبری است — پلی میان پژوهش‌های علمی تراز اول و اجرای دقیق معماری.",
+        "ctaPrimary": "درخواست مشاوره و پروژه",
+        "ctaSecondary": "مشاهده خدمات",
+        "imageAlt": "معماری معاصر اقلیمی با لوورهای سفالی و سنگ تراورتن زیر نور طبیعی آلپ",
+        "imageCaption": "هندسه خورشیدی، عملکرد پوسته و کیفیت فضایی — طراحی‌شده بر پایه فیزیک ساختمان و اقلیم.",
+        "metrics": [
+          { "value": "+۱۴", "label": "مقاله علمی در ژورنال‌های معتبر Q1" },
+          { "value": "۷۴", "label": "شهر ایران در مجموعه رایگان ITMY" },
+          { "value": "۲", "label": "پلاگین آزاد گرس‌هاپر در Food4Rhino" },
+          { "value": "+۱۰", "label": "سال تجربه شبیه‌سازی، BIM و تدریس" }
+        ]
+      },
+      "services": {
+        "eyebrow": "۰۱ / خدمات تخصصی",
+        "title": "علم دقیق ساختمان، در خدمت معماری قابل ساخت.",
+        "lead": "از بهینه‌سازی پوسته در مراحل اولیه طراحی تا هماهنگی BIM، ارزیابی کربن چرخه حیات (LCA) و آموزش تخصصی تیم‌ها — هر پروژه بر پایه موتورهای شبیه‌سازی معتبر و گزارش‌های شفاف تحویل داده می‌شود.",
+        "items": [
+          {
+            "num": "۰۱",
+            "title": "شبیه‌سازی عملکرد ساختمان (BPS)",
+            "summary": "مدل‌سازی کمی مصرف انرژی، نور روز، خیرگی، آسایش حرارتی، تهویه طبیعی و آکوستیک فضایی در اقلیم‌های گرم‌وخُشک، معتدل و کوهستانی.",
+            "deliverables": [
+              "شبیه‌سازی کامل انرژی ساختمان و بهینه‌سازی راهبردهای غیرفعال",
+              "تحلیل نور روز، نورپردازی زیستی (Circadian) و آسایش بصری",
+              "تحلیل جریان هوا، باد شهری (CFD) و آکوستیک فضاهای داخلی",
+              "بهینه‌سازی چندهدفه پارامتریک پوسته و سایه‌بان‌های معماری"
+            ],
+            "tools": ["EnergyPlus", "Ladybug & Honeybee", "Radiance", "DIALux evo", "Eddy3D / CFD", "Wallacei"]
+          },
+          {
+            "num": "۰۲",
+            "title": "طراحی معماری، BIM و هماهنگی سازه‌ای",
+            "summary": "طراحی معماری و پیاده‌سازی یکپارچه BIM با تلفیق هندسه پارامتریک، هماهنگی دقیق معماری و سازه، و مدیریت محیط داده مشترک (CDE).",
+            "deliverables": [
+              "مدل‌سازی، هماهنگی BIM و استقرار جریان کاری CDE",
+              "هم‌افزایی طراحی معماری و الزامات سازه‌ای در فاز اجرا",
+              "طراحی پارامتریک نما و سامانه‌های سایه‌بان هوشمند",
+              "ارائه تعاملی فضا در واقعیت مجازی و افزوده (VR/AR)"
+            ],
+            "tools": ["Revit", "Rhino", "Grasshopper", "BIM / CDE", "Revit Insight", "VR / AR"]
+          },
+          {
+            "num": "۰۳",
+            "title": "ارزیابی چرخه حیات (LCA)، خورشیدی و اقلیم شهری",
+            "summary": "راهکارهای کربن‌زدایی شامل ارزیابی کربن نهفته و بهره‌برداری، فتوولتائیک یکپارچه با ساختمان (BIPV)، مواد تغییرفازدهنده (PCM) و راه‌حل‌های مبتنی بر طبیعت (NbS).",
+            "deliverables": [
+              "ارزیابی چرخه حیات ساختمان (LCA) و تحلیل EPD مصالح",
+              "مطالعه تولید برق و سایه‌اندازی پنل‌های BIPV در نما و بام",
+              "تحلیل خرداقلیم شهری، بام سبز و کاهش موج گرما",
+              "پایش جزیره گرمایی شهری (UHI) با GIS و سنجش از دور"
+            ],
+            "tools": ["One Click LCA", "SimaPro", "ENVI-met", "QGIS", "Python / ML", "ChameleonPCM"]
+          },
+          {
+            "num": "۰۴",
+            "title": "آموزش، کارگاه‌های تخصصی و مشاوره پژوهشی",
+            "summary": "آموزش کاربردی برای دفاتر معماری، شرکت‌های مهندسی، دانشگاه‌ها و پژوهشگران — تبدیل ابزارهای پیچیده شبیه‌سازی به یک فرآیند شفاف و تکرارپذیر.",
+            "deliverables": [
+              "کارگاه‌های اختصاصی Ladybug، Honeybee، EnergyPlus و Revit Insight",
+              "مشاوره روش‌شناسی پایان‌نامه، مقاله Q1 و چارچوب‌های بهینه‌سازی",
+              "منتورینگ تیم‌های مسابقات بین‌المللی (همچون Solar Decathlon)",
+              "توسعه اسکریپت‌های سفارشی گرس‌هاپر و پردازش داده‌های اقلیمی"
+            ],
+            "tools": ["آموزش اختصاصی", "تدریس دانشگاهی", "مشاوره مقاله Q1", "اسکریپت سفارشی"]
+          }
+        ],
+        "visuals": [
+          {
+            "src": "daylight-model",
+            "tag": "فیزیک نور روز و آسایش حرارتی",
+            "caption": "کالیبراسیون دقیق رف‌های نوری، سایه‌بان‌ها و خرداقلیم حیاط پیش از ورود پروژه به مرحله ساخت."
+          },
+          {
+            "src": "bipv-facade",
+            "tag": "نمای خورشیدی (BIPV) و پوسته سبز",
+            "caption": "ایجاد تعادل میان تولید انرژی خورشیدی، کنترل تابش و پوسته‌های سبز در برابر گرمایش شهری."
+          },
+          {
+            "src": "studio-materials",
+            "tag": "مدل‌سازی BIM و کربن مصالح (LCA)",
+            "caption": "پیوند مستقیم میان انتخاب مصالح ساختمانی، بودجه کربن (EPD) و مدل‌های هماهنگ‌شده BIM."
+          }
+        ]
+      },
+      "approach": {
+        "eyebrow": "۰۲ / روش کار ما",
+        "title": "از نخستین ایده اقلیمی تا تحویل مستند و قابل استناد.",
+        "steps": [
+          {
+            "num": "۰۱",
+            "title": "اقلیم‌شناسی و شناخت دقیق پروژه",
+            "text": "هر پروژه با داده‌های آب‌وهوایی معتبر (TMY/EPW)، سناریوهای تغییر اقلیم آینده، هندسه خورشیدی و محدودیت‌های کارفرما آغاز می‌شود تا شاخص‌های هدف دقیق تعیین شوند."
+          },
+          {
+            "num": "۰۲",
+            "title": "شبیه‌سازی تکراری و بهینه‌سازی چندهدفه",
+            "text": "گزینه‌های پوسته، نسبت پنجره، سایه‌بان، BIPV و بام سبز را با موتورهای فیزیکی کالیبره‌شده و الگوریتم‌های بهینه‌سازی می‌سنجیم تا بهترین تعادل عملکردی آشکار شود."
+          },
+          {
+            "num": "۰۳",
+            "title": "خروجی اجرایی، مدل تمیز و انتقال دانش",
+            "text": "به‌جای جداول پیچیده و غیرقابل فهم، گزارش‌های گرافیکی شفاف، مدل‌های استاندارد BIM/Grasshopper و توصیه‌های دقیق طراحی برای کارفرما یا چاپ علمی تحویل می‌گیرید."
+          }
+        ]
+      },
+      "work": {
+        "eyebrow": "۰۳ / ابزارهای آزاد، پژوهش‌ها و کتاب‌ها",
+        "title": "استوار بر ابزارهای متن‌باز و پژوهش‌های داوری‌شده.",
+        "lead": "خدمات مشاوره‌ای ما مستقیم از دل توسعه ابزارهای آزاد، دادگان اقلیمی ایران، مقالات ژورنال‌های Q1 و کتاب‌های تخصصی منتشرشده شکل گرفته است.",
+        "filters": [
+          { "id": "all", "label": "همه آثار" },
+          { "id": "tools", "label": "ابزارها و داده‌ها" },
+          { "id": "research", "label": "مقالات Q1" },
+          { "id": "books", "label": "کتاب‌ها" }
+        ],
+        "items": [
+          {
+            "category": "tools",
+            "badge": "پلاگین گرس‌هاپر · Food4Rhino",
+            "year": "ابزار رایگان",
+            "title": "BPSimulation Weather File Tools",
+            "description": "پلاگین آزاد گرس‌هاپر ساخته‌شده زیر مجموعه BPSimulation برای خوانش، ویرایش و تحلیل فایل‌های آب‌وهوایی EnergyPlus (EPW) به‌صورت مستقیم در محیط راینو.",
+            "linkLabel": "دانلود از Food4Rhino",
+            "url": "https://www.food4rhino.com/en/app/bpsimulation-weather-file-tools"
+          },
+          {
+            "category": "tools",
+            "badge": "دادگان اقلیمی آزاد · GitHub",
+            "year": "۷۴ شهر ایران",
+            "title": "مجموعه فایل‌های آب‌وهوایی EPW ایران (ITMY)",
+            "description": "مخزن رایگان فایل‌های اقلیمی EnergyPlus (EPW) برای ۷۴ شهر ایران بر پایه داده‌های مرکز تحقیقات راه، مسکن و شهرسازی — مرجع کاربردی برای شبیه‌سازی انرژی و نور روز در ایران.",
+            "linkLabel": "دریافت از گیت‌هاب",
+            "url": "https://github.com/hamedsangin/ITMY"
+          },
+          {
+            "category": "tools",
+            "badge": "پلاگین گرس‌هاپر · Food4Rhino",
+            "year": "ابزار رایگان",
+            "title": "پلاگین ChameleonPCM",
+            "description": "مجموعه کامپوننت‌های تخصصی گرس‌هاپر برای شبیه‌سازی پویا و ارزیابی حرارتی مواد تغییرفازدهنده (PCM) در جداره ساختمان با موتور EnergyPlus.",
+            "linkLabel": "مشاهده در Food4Rhino",
+            "url": "https://www.food4rhino.com/en/app/chameleonpcm"
+          },
+          {
+            "category": "tools",
+            "badge": "برنده چالش ACS · هکاتون NOI ایتالیا",
+            "year": "۲۰۲۶",
+            "title": "Resilience Room (Agent-101)",
+            "description": "پروژه برنده در NOI Techpark بولزانو — سامانه تصمیم‌یار چندعامله هوشمند (Multi-Agent AI) برای مدیریت بحران‌ها و امواج گرمایی شهری بر پایه داده‌های باز تیرول جنوبی.",
+            "linkLabel": "مشاهده پروژه",
+            "url": "https://github.com/hamedsangin/agent-101-resilience-room"
+          },
+          {
+            "category": "research",
+            "badge": "ژورنال Energy and Buildings (Q1)",
+            "year": "پژوهش مشترک",
+            "title": "عملکرد انرژی فتوولتائیک یکپارچه با ساختمان (BIPV) در برج‌های تهران",
+            "description": "مطالعه مشترک بر روی نمای خورشیدی و بام ساختمان‌های بلندمرتبه برای ارزیابی تولید برق، بار حرارتی و بهینه‌سازی طراحی پوسته.",
+            "linkLabel": "مطالعه مقاله (DOI)",
+            "url": "https://doi.org/10.1016/j.enbuild.2020.110707"
+          },
+          {
+            "category": "research",
+            "badge": "ژورنال Energy Reports (Q1)",
+            "year": "۲۰۲۶ · مشترک",
+            "title": "اثر جزیره گرمایی شهری (UHI) بر بازده پنل‌های فتوولتائیک در مشهد",
+            "description": "پژوهش مشترک درباره پیوند میان خرداقلیم شهری و دمای عملکرد پنل‌های خورشیدی در بافت شهری نیمه‌خشک.",
+            "linkLabel": "مطالعه مقاله (DOI)",
+            "url": "https://doi.org/10.1016/j.egyr.2026.109044"
+          },
+          {
+            "category": "research",
+            "badge": "ژورنال Buildings (Q1)",
+            "year": "پژوهش مشترک",
+            "title": "روش‌شناسی طراحی پوسته برای بهینه‌سازی هم‌زمان نور روز و تهویه طبیعی",
+            "description": "چارچوب محاسباتی برای ارتقای هم‌زمان کیفیت روشنایی طبیعی، آسایش بصری و جریان تهویه متقابل در پوسته‌های معماری.",
+            "linkLabel": "مطالعه مقاله (DOI)",
+            "url": "https://doi.org/10.3390/buildings13112840"
+          },
+          {
+            "category": "research",
+            "badge": "ژورنال Building and Environment (Q1)",
+            "year": "۲۰۲۴",
+            "title": "بهینه‌سازی چندهدفه انرژی و نور روز پوسته مدارس در اقلیم‌های ایران",
+            "description": "چارچوب بهینه‌سازی در اقلیم‌های بیابانی، نیمه‌خشک و مدیترانه‌ای ایران برای ارتقای کیفیت نور کلاس‌ها همراه با کاهش مصرف سالانه انرژی.",
+            "linkLabel": "مطالعه مقاله (DOI)",
+            "url": "https://doi.org/10.1016/j.buildenv.2024.111424"
+          },
+          {
+            "category": "research",
+            "badge": "ژورنال Energy Reports (Q1)",
+            "year": "۲۰۲۶",
+            "title": "پوسته‌های تطبیقی زیست‌الهام (Biomimetic) برای انرژی، نور روز و آب",
+            "description": "ارزیابی یکپارچه نماهای تطبیقی زیست‌الهام جهت ایجاد تعادل میان کنترل تابش، استقلال نور روز و عملکرد رطوبتی در اقلیم‌های نیمه‌خشک.",
+            "linkLabel": "مطالعه مقاله (DOI)",
+            "url": "https://doi.org/10.1016/j.egyr.2026.109591"
+          },
+          {
+            "category": "books",
+            "badge": "تألیف مشترک · کتابخانه ملی ایران",
+            "year": "کتاب تخصصی",
+            "title": "مروری بر استراتژی‌های طراحی غیرفعال در سرمایش و گرمایش",
+            "description": "کتاب مرجع معماری با تمرکز بر گرمایش غیرفعال خورشیدی، تهویه طبیعی، جرم حرارتی و راهکارهای سازگاری اقلیمی.",
+            "linkLabel": "مشاهده در کتابخانه ملی",
+            "url": "http://opac.nlai.ir/opac-prod/bibliographic/8689219"
+          },
+          {
+            "category": "books",
+            "badge": "ترجمه مشترک · فیزیک ساختمان",
+            "year": "کتاب تخصصی",
+            "title": "دینامیک سیالات محاسباتی (CFD) در طراحی ساختمان",
+            "description": "ترجمه تخصصی از انگلیسی به فارسی جهت ارائه روش‌های کاربردی تحلیل جریان هوا، تهویه و مهندسی باد به معماران و مهندسان فارسی‌زبان.",
+            "linkLabel": "مشاهده در کتابخانه ملی",
+            "url": "http://opac.nlai.ir/opac-prod/bibliographic/8693142"
+          },
+          {
+            "category": "books",
+            "badge": "مجموعه تألیفی · فناوری‌های نوین",
+            "year": "۲ جلد",
+            "title": "راهنمای شش‌مرحله‌ای طراحی با واقعیت مجازی (VR) و واقعیت افزوده (AR)",
+            "description": "دو کتاب کاربردی درباره به‌کارگیری VR و AR در ارائه فضایی معماری، تعامل کاربر و کاهش مصرف انرژی ساختمان‌ها.",
+            "linkLabel": "مشاهده در کتابخانه ملی",
+            "url": "http://opac.nlai.ir/opac-prod/bibliographic/8900347"
+          }
+        ]
+      },
+      "founders": {
+        "eyebrow": "۰۴ / بنیان‌گذاران",
+        "title": "دو تخصص مکمل، در یک استودیو.",
+        "lead": "استودیو آرکلیما (BPSimulation.ir) به‌صورت مستقیم توسط دو بنیان‌گذار خود اداره می‌شود — تلفیقی از طراحی معماری و BIM، شناخت سازه، فیزیک انرژی ساختمان و پژوهش اقلیمی میان اروپا و ایران.",
+        "people": [
+          {
+            "id": "hamed",
+            "initials": "HS",
+            "name": "حامد سنگین",
+            "role": "هم‌بنیان‌گذار · متخصص شبیه‌سازی عملکرد ساختمان، اقلیم شهری و BIM",
+            "location": "بولزانو، ایتالیا",
+            "bio": "پژوهشگر میان‌رشته‌ای در مؤسسه انرژی‌های تجدیدپذیر Eurac Research (بولزانو) و دانشجوی مستر سطح دوم BIM در دانشگاه پیزا. دارای دو مدرک کارشناسی‌ارشد مهندسی محیط‌زیست و سرزمین (گرایش تغییر اقلیم — پلی‌تکنیک تورین) و معماری پایدار (دانشگاه هنر تهران) و کارشناسی مهندسی عمران.",
+            "highlights": [
+              "پژوهشگر مؤسسه Eurac Research (راه‌حل‌های مبتنی بر طبیعت و خرداقلیم شهری)",
+              "پژوهشگر برگزیده برنامه Google Antigravity for Science (۲۰۲۶–۲۰۲۷) و OpenAI",
+              "شاخص H-index برابر ۹ در گوگل اسکالر · داور بیش از ۲۳ ژورنال بین‌المللی Q1/Q2",
+              "توسعه‌دهنده پلاگین‌های BPSimulation Weather Tools، ChameleonPCM و مخزن ITMY ایران"
+            ],
+            "links": [
+              { "label": "رزومه آکادمیک", "url": "https://hamedsangin.cv/" },
+              { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=AbOPpfAAAAAJ&hl=en" },
+              { "label": "LinkedIn", "url": "https://www.linkedin.com/in/hamedsangin" },
+              { "label": "GitHub", "url": "https://github.com/hamedsangin" },
+              { "label": "ORCID", "url": "https://orcid.org/0000-0002-1446-2500" }
+            ]
+          },
+          {
+            "id": "kiana",
+            "initials": "KH",
+            "name": "کیانا حقیقت‌نژاد چوبری",
+            "role": "هم‌بنیان‌گذار · معمار، طراح BIM و متخصص انرژی و LCA",
+            "location": "بولزانو، ایتالیا",
+            "bio": "طراح معماری و BIM در دفتر Studio Sartori Piazzi srl (بولزانو، ایتالیا)، با سابقه کار به‌عنوان طراح و تحلیل‌گر سازه در MAD Ingegneria srl و پژوهشگر در Eurac Research. دارای دو مدرک کارشناسی‌ارشد مهندسی محیط‌زیست و سرزمین (پلی‌تکنیک تورین) و معماری پایدار (دانشگاه هنر تهران) و کارشناسی معماری (دانشگاه گیلان).",
+            "highlights": [
+              "طراح معماری و BIM در استودیو Sartori Piazzi srl در بولزانو، ایتالیا",
+              "پژوهش ارشد در پلی‌تکنیک تورین درباره کاهش جزیره گرمایی شهری با سنجش از دور",
+              "دارای گواهینامه‌های One Click LCA و EPD · متخصص Revit، Rhino، Grasshopper و EnergyPlus",
+              "نویسنده مقالات Q1 (Energy & Buildings، Energy Reports، Buildings) و مدرس BIM و BPS از ۱۳۹۵"
+            ],
+            "links": [
+              { "label": "LinkedIn", "url": "https://www.linkedin.com/in/kiana-haghighat-nejad-/" },
+              { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=KO6U308AAAAJ&hl=en" },
+              { "label": "ORCID", "url": "https://orcid.org/0000-0002-3742-3539" },
+              { "label": "پایان‌نامه PoliTo", "url": "https://webthesis.biblio.polito.it/32612/" }
+            ]
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "۰۵ / اکوسیستم و شبکه‌ها",
+        "title": "درگاه مرکزی آثار، آموزش‌ها و فعالیت‌های ما.",
+        "lead": "وب‌سایت BPSimulation.ir پایگاه اصلی اتصال خدمات مشاوره‌ای، رزومه علمی، ابزارهای آزاد و به‌زودی کانال یوتیوب آموزشی و صفحه هنری ما خواهد بود.",
+        "cards": [
+          {
+            "kind": "live",
+            "tag": "پورتفولیو و رزومه علمی",
+            "title": "hamedsangin.cv",
+            "description": "رزومه کامل آکادمیک، فهرست کامل مقالات Q1، سوابق داوری بین‌المللی و دانلود فایل PDF رزومه.",
+            "cta": "مشاهده وب‌سایت",
+            "url": "https://hamedsangin.cv/"
+          },
+          {
+            "kind": "live",
+            "tag": "کدهای آزاد و دادگان اقلیمی",
+            "title": "GitHub و Food4Rhino",
+            "description": "مخازن رایگان از جمله فایل‌های آب‌وهوایی ۷۴ شهر ایران (ITMY)، پروژه Agent-101 و پلاگین‌های گرس‌هاپر.",
+            "cta": "مشاهده گیت‌هاب",
+            "url": "https://github.com/hamedsangin"
+          },
+          {
+            "kind": "live",
+            "tag": "ارتباط مستقیم و روزمره",
+            "title": "اینستاگرام و تلگرام",
+            "description": "پیگیری یادداشت‌های تخصصی، روند کارهای محاسباتی، اسکیس‌ها و ارتباط سریع برای همکاری.",
+            "cta": "@hamed.sangin",
+            "url": "https://www.instagram.com/hamed.sangin/"
+          },
+          {
+            "kind": "soon",
+            "slot": "youtube",
+            "tag": "آموزش ویدیویی · به‌زودی",
+            "title": "کانال یوتیوب",
+            "description": "آموزش‌های ساختارمند فارسی و انگلیسی شامل Ladybug Tools، Honeybee، EnergyPlus، مدل‌سازی BIM و معماری اقلیمی.",
+            "cta": "به‌زودی راه‌اندازی می‌شود",
+            "url": ""
+          },
+          {
+            "kind": "soon",
+            "slot": "art",
+            "tag": "آرشیو هنری · به‌زودی",
+            "title": "صفحه هنری و طراحی",
+            "description": "گالری منتخب طراحی‌ها، مطالعات نور و فرم، تصویرسازی‌های معماری و آثار هنری مستقل.",
+            "cta": "به‌زودی راه‌اندازی می‌شود",
+            "url": ""
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "۰۶ / پرسش‌های متداول",
+        "title": "پاسخ پرسش‌های رایج پیش از شروع همکاری.",
+        "items": [
+          {
+            "q": "استودیو آرکلیما (BPSimulation.ir) چه خدماتی ارائه می‌دهد؟",
+            "a": "خدمات ما شامل شبیه‌سازی عملکرد ساختمان (انرژی، نور روز، آسایش حرارتی، جریان هوا CFD و آکوستیک)، مدل‌سازی و هماهنگی BIM (رویت، راینو، گرس‌هاپر)، ارزیابی چرخه حیات (One Click LCA و EPD)، طراحی BIPV و راه‌حل‌های مبتنی بر طبیعت، و همچنین برگزاری کارگاه‌های آموزشی و مشاوره پژوهشی است."
+          },
+          {
+            "q": "آیا امکان همکاری با کارفرمایان در ایران و اروپا وجود دارد؟",
+            "a": "بله. هر دو بنیان‌گذار ساکن بولزانو (ایتالیا) هستند و به سه زبان فارسی، انگلیسی و ایتالیایی فعالیت می‌کنند. همکاری با دفاتر معماری، مهندسان مشاور، کارفرمایان و دانشگاه‌ها در ایران، ایتالیا و سراسر جهان به‌صورت ریموت و ساختارمند انجام می‌شود."
+          },
+          {
+            "q": "در پروژه‌ها از چه نرم‌افزارها و موتورهای تحلیلی استفاده می‌کنید؟",
+            "a": "ما از ابزارهای معتبر علمی و صنعتی شامل EnergyPlus، Ladybug Tools، Honeybee، Radiance، DIALux evo، Eddy3D، Butterfly، ODEON، ENVI-met، One Click LCA، SimaPro، Revit، Rhino، Grasshopper، Wallacei، jEPlus، QGIS و پایتون استفاده می‌کنیم."
+          },
+          {
+            "q": "چطور می‌توانم فایل‌های آب‌وهوایی EPW ایران (ITMY) و پلاگین‌های گرس‌هاپر را دانلود کنم؟",
+            "a": "هر دو به‌صورت کاملاً رایگان در بخش «ابزارها و پژوهش‌ها» در همین صفحه لینک شده‌اند: مخزن ITMY در گیت‌هاب شامل فایل‌های EPW برای ۷۴ شهر ایران است و پلاگین‌های BPSimulation Weather File Tools و ChameleonPCM به‌صورت آزاد در سایت Food4Rhino قابل دانلود هستند."
+          },
+          {
+            "q": "آیا دوره آموزشی خصوصی برای تیم‌ها یا مشاوره پایان‌نامه و مقاله هم دارید؟",
+            "a": "بله. امکان برگزاری کارگاه‌های اختصاصی برای دفاتر معماری (BIM، Revit Insight، Ladybug/Honeybee، EnergyPlus و نور روز) و همچنین منتورینگ روش‌شناسی پژوهش، مقالات Q1 و مسابقات بین‌المللی مانند Solar Decathlon فراهم است."
+          }
+        ]
+      },
+      "contact": {
+        "eyebrow": "۰۷ / ارتباط و ثبت سفارش",
+        "title": "پروژه، پرسش پژوهشی یا کارگاه آموزشی در ذهن دارید؟",
+        "lead": "کوتاه درباره موضوع پروژه، اقلیم و زمان‌بندی خود بنویسید. پیام شما مستقیم به دست ما می‌رسد و بدون واسطه پاسخ می‌دهیم.",
+        "locationLabel": "موقعیت استودیو",
+        "locationValue": "بولزانو، تیرول جنوبی، ایتالیا · همکاری ریموت با ایران و سراسر جهان",
+        "directLabel": "راه‌های ارتباط مستقیم",
+        "revealHamed": "نمایش ایمیل حامد",
+        "revealKiana": "نمایش ایمیل کیانا",
+        "copyBtn": "کپی",
+        "copied": "کپی شد!",
+        "telegramCta": "پیام مستقیم در تلگرام (@sir_architect)",
+        "form": {
+          "heading": "تنظیم خلاصه پروژه",
+          "note": "متن درخواست شما را مرتب آماده می‌کند تا با یک کلیک در ایمیل ارسال کنید یا کپی نمایید.",
+          "nameLabel": "نام شما یا نام دفتر",
+          "namePlaceholder": "مثلاً: سارا احمدی / استودیو معماری...",
+          "topicLabel": "نوع همکاری",
+          "topics": [
+            "شبیه‌سازی عملکرد ساختمان (انرژی / نور روز / CFD)",
+            "مدل‌سازی BIM و هماهنگی معماری",
+            "ارزیابی چرخه حیات (LCA) / BIPV / اقلیم شهری",
+            "کارگاه آموزشی، تدریس یا مشاوره پژوهشی",
+            "همکاری تحقیقاتی / رسانه / سایر موارد"
+          ],
+          "recipientLabel": "گیرنده پیام",
+          "recipients": [
+            { "id": "both", "label": "هر دو بنیان‌گذار (حامد و کیانا)" },
+            { "id": "hamed", "label": "حامد سنگین (شبیه‌سازی، اقلیم شهری، BIM، ابزارها)" },
+            { "id": "kiana", "label": "کیانا حقیقت‌نژاد (معماری، BIM، LCA، انرژی)" }
+          ],
+          "messageLabel": "شرح کوتاه پروژه و زمان‌بندی",
+          "messagePlaceholder": "کاربری ساختمان، شهر یا اقلیم، نیاز تحلیلی یا نرم‌افزاری و زمان تحویل مدنظر...",
+          "submitEmail": "ارسال با ایمیل",
+          "copyBrief": "کپی متن درخواست",
+          "copiedMsg": "متن درخواست در حافظه کپی شد."
+        }
+      },
+      "footer": {
+        "tagline": "معماری اقلیمی، شبیه‌سازی عملکرد ساختمان، BIM و LCA — بنیان‌گذاری حامد سنگین و کیانا حقیقت‌نژاد چوبری.",
+        "rights": "آرکلیما · BPSimulation.ir",
+        "backToTop": "بازگشت به بالا"
+      }
+    },
+    "it": {
+      "code": "it",
+      "dir": "ltr",
+      "path": "/it/",
+      "canonical": "https://bpsimulation.ir/it/",
+      "ogLocale": "it_IT",
+      "label": "IT",
+      "nativeName": "Italiano",
+      "seo": {
+        "title": "ARCLIMA (BPSimulation.ir) — Simulazione Energetica Edifici, BIM e Architettura Bioclimatica",
+        "description": "Studio indipendente di simulazione delle prestazioni edilizie (BPS), progettazione BIM, LCA e architettura bioclimatica fondato a Bolzano da Hamed Sangin e Kiana Haghighatnejad Chobari. EnergyPlus, Ladybug Tools, Revit, One Click LCA e ricerca climatica.",
+        "keywords": "Simulazione energetica edifici, BPS, Consulenza BIM Bolzano, Architettura bioclimatica Alto Adige, One Click LCA, BIPV, Nature-based Solutions, EnergyPlus, Ladybug Tools, Hamed Sangin, Kiana Haghighatnejad Chobari, ARCLIMA"
+      },
+      "nav": {
+        "skip": "Vai al contenuto principale",
+        "services": "Servizi",
+        "work": "Strumenti e Ricerca",
+        "founders": "Fondatori",
+        "channels": "Canali",
+        "faq": "FAQ",
+        "contact": "Avvia un Progetto",
+        "menuOpen": "Apri menu di navigazione",
+        "menuClose": "Chiudi menu di navigazione",
+        "themeToggle": "Cambia tema chiaro o scuro"
+      },
+      "hero": {
+        "eyebrow": "BOLZANO, ITALIA & CONSULENZA INTERNAZIONALE · BPSIMULATION.IR",
+        "title": "Architettura bioclimatica, guidata dalla simulazione e dall’ingegneria.",
+        "subtitle": "ARCLIMA è uno studio indipendente di simulazione prestazionale degli edifici (BPS), BIM e progettazione sostenibile co-fondato da Hamed Sangin e Kiana Haghighatnejad Chobari — dove ricerca scientifica Q1 e pratica progettuale si incontrano.",
+        "ctaPrimary": "Parliamo del Progetto",
+        "ctaSecondary": "Scopri i Servizi",
+        "imageAlt": "Padiglione contemporaneo bioclimatico in legno, pietra travertino e brise-soleil in terracotta nella luce alpina",
+        "imageCaption": "Geometria solare, fisica dell’involucro e qualità materica — progettate a partire dal clima locale.",
+        "metrics": [
+          { "value": "14+", "label": "Pubblicazioni Scientifiche Q1" },
+          { "value": "74", "label": "Città nel Dataset Open EPW (ITMY)" },
+          { "value": "2", "label": "Plugin Grasshopper su Food4Rhino" },
+          { "value": "10+", "label": "Anni in BPS, BIM e Formazione" }
+        ]
+      },
+      "services": {
+        "eyebrow": "01 / COMPETENZE",
+        "title": "Fisica dell’edificio rigorosa, tradotta in architettura costruibile.",
+        "lead": "Dall’ottimizzazione preliminare dell’involucro al coordinamento BIM, fino alla valutazione LCA del ciclo di vita e alla formazione tecnica: ogni incarico unisce validazione scientifica e chiarezza progettuale.",
+        "items": [
+          {
+            "num": "01",
+            "title": "Simulazione Prestazionale Edifici (BPS)",
+            "summary": "Modellazione quantitativa di fabbisogno energetico, luce naturale, comfort termico e visivo, ventilazione naturale (CFD) e acustica per climi alpini, mediterranei e aridi.",
+            "deliverables": [
+              "Modellazione energetica dinamica e strategie passive",
+              "Analisi illuminotecnica naturale, luce circadiana e abbagliamento",
+              "Fluidodinamica computazionale (CFD) e acustica ambientale",
+              "Ottimizzazione parametrica multi-obiettivo di facciate e schermature"
+            ],
+            "tools": ["EnergyPlus", "Ladybug & Honeybee", "Radiance", "DIALux evo", "Eddy3D / CFD", "Wallacei"]
+          },
+          {
+            "num": "02",
+            "title": "Progettazione BIM e Coordinamento",
+            "summary": "Progettazione architettonica e produzione BIM integrata che coniuga geometria parametrica, coordinamento architettonico-strutturale e gestione del Common Data Environment (CDE).",
+            "deliverables": [
+              "Modellazione BIM, coordinamento disciplinare e gestione CDE",
+              "Integrazione tra esigenze architettoniche e strutturali",
+              "Involucri parametrici e sistemi di schermatura solare",
+              "Visualizzazione immersiva VR/AR per revisioni di progetto"
+            ],
+            "tools": ["Revit", "Rhino", "Grasshopper", "BIM / CDE", "Revit Insight", "VR / AR"]
+          },
+          {
+            "num": "03",
+            "title": "LCA, Rinnovabili (BIPV) e Microclima Urbano",
+            "summary": "Strategie di decarbonizzazione che integrano carbonio incorporato e operativo, fotovoltaico integrato (BIPV), materiali a cambiamento di fase (PCM) e Nature-based Solutions (NbS).",
+            "deliverables": [
+              "Life Cycle Assessment (LCA) dell’edificio e analisi EPD",
+              "Studi di producibilità e ombreggiamento BIPV in copertura e facciata",
+              "Microclima urbano, tetti verdi e mitigazione delle ondate di calore",
+              "Diagnostica GIS e telerilevamento delle isole di calore urbane (UHI)"
+            ],
+            "tools": ["One Click LCA", "SimaPro", "ENVI-met", "QGIS", "Python / ML", "ChameleonPCM"]
+          },
+          {
+            "num": "04",
+            "title": "Formazione, Workshop e Consulenza Scientifica",
+            "summary": "Percorsi formativi su misura per studi di architettura, società di ingegneria, università e ricercatori — trasformando strumenti complessi in flussi di lavoro operativi.",
+            "deliverables": [
+              "Workshop pratici su Ladybug Tools, EnergyPlus e Revit Insight",
+              "Mentoring per tesi magistrali, dottorati e pubblicazioni Q1",
+              "Supporto metodologico per concorsi internazionali (es. Solar Decathlon)",
+              "Script personalizzati Grasshopper e pipeline di dati climatici"
+            ],
+            "tools": ["Workshop Aziendali", "Docenza Universitaria", "Rigore Peer-Review", "Script Custom"]
+          }
+        ],
+        "visuals": [
+          {
+            "src": "daylight-model",
+            "tag": "LUCE NATURALE E FISICA TERMICA",
+            "caption": "Calibrazione di mensole solari, luce diurna e microclima di corte prima della fase esecutiva."
+          },
+          {
+            "src": "bipv-facade",
+            "tag": "BIPV E INVOLUCRI NATURE-BASED",
+            "caption": "Equilibrio tra generazione fotovoltaica integrata, schermatura passiva e verde architettonico."
+          },
+          {
+            "src": "studio-materials",
+            "tag": "BIM E IMPATTO AMBIENTALE (LCA)",
+            "caption": "Connessione diretta tra selezione materica, dichiarazioni EPD e modelli BIM coordinati."
+          }
+        ]
+      },
+      "approach": {
+        "eyebrow": "02 / METODOLOGIA",
+        "title": "Dal primo schizzo climatico alla prestazione verificata.",
+        "steps": [
+          {
+            "num": "01",
+            "title": "Analisi Climatica e Diagnostica",
+            "text": "Ogni incarico parte da file climatici locali (TMY/EPW), proiezioni climatiche future, geometria solare e vincoli progettuali per definire obiettivi misurabili."
+          },
+          {
+            "num": "02",
+            "title": "Simulazione Iterativa e Ottimizzazione",
+            "text": "Valutiamo stratigrafie, rapporti vetrati, schermature, BIPV e NbS con motori fisici calibrati e ottimizzazione multi-obiettivo per rendere chiari i compromessi progettuali."
+          },
+          {
+            "num": "03",
+            "title": "Elaborati Operativi e Trasferimento",
+            "text": "Consegniamo report grafici leggibili, modelli BIM e Grasshopper puliti e raccomandazioni progettuali pronte per committenti, iter autorizzativi o pubblicazione."
+          }
+        ]
+      },
+      "work": {
+        "eyebrow": "03 / STRUMENTI OPEN, RICERCA E LIBRI",
+        "title": "Radicati in software aperti e ricerca peer-reviewed.",
+        "lead": "La nostra attività professionale nasce direttamente dallo sviluppo di strumenti open-source, dataset climatici, articoli su riviste Q1 e volumi tecnici pubblicati.",
+        "filters": [
+          { "id": "all", "label": "Tutto" },
+          { "id": "tools", "label": "Strumenti e Dati" },
+          { "id": "research", "label": "Ricerca Q1" },
+          { "id": "books", "label": "Libri" }
+        ],
+        "items": [
+          {
+            "category": "tools",
+            "badge": "Plugin Grasshopper · Food4Rhino",
+            "year": "Open Tool",
+            "title": "BPSimulation Weather File Tools",
+            "description": "Plugin open-access per Grasshopper sviluppato sotto il progetto BPSimulation per analizzare, verificare e visualizzare file climatici EnergyPlus (EPW) dentro Rhino.",
+            "linkLabel": "Apri su Food4Rhino",
+            "url": "https://www.food4rhino.com/en/app/bpsimulation-weather-file-tools"
+          },
+          {
+            "category": "tools",
+            "badge": "Dataset Climatico Open · GitHub",
+            "year": "74 Città",
+            "title": "ITMY — File Climatici EPW per 74 Città dell’Iran",
+            "description": "Archivio pubblico di file climatici EnergyPlus (EPW) basati su dati BHRC, a supporto di simulazioni energetiche e illuminotecniche affidabili.",
+            "linkLabel": "Scarica su GitHub",
+            "url": "https://github.com/hamedsangin/ITMY"
+          },
+          {
+            "category": "tools",
+            "badge": "Plugin Grasshopper · Food4Rhino",
+            "year": "Open Tool",
+            "title": "ChameleonPCM",
+            "description": "Suite di componenti Grasshopper per integrare e simulare materiali a cambiamento di fase (PCM) negli involucri edilizi con EnergyPlus.",
+            "linkLabel": "Apri su Food4Rhino",
+            "url": "https://www.food4rhino.com/en/app/chameleonpcm"
+          },
+          {
+            "category": "tools",
+            "badge": "1° Posto · NOI Hackathon SFSCON",
+            "year": "2026",
+            "title": "Resilience Room (Agent-101)",
+            "description": "Vincitore della ACS Group Challenge al NOI Techpark di Bolzano: sistema decisionale multi-agente basato su AI e open data dell’Alto Adige per la gestione delle emergenze urbane.",
+            "linkLabel": "Esplora Progetto",
+            "url": "https://github.com/hamedsangin/agent-101-resilience-room"
+          },
+          {
+            "category": "research",
+            "badge": "Energy and Buildings (Q1)",
+            "year": "Studio Congiunto",
+            "title": "Prestazioni Energetiche BIPV in Edifici Alti (Caso Studio Teheran)",
+            "description": "Valutazione co-firmata del fotovoltaico integrato in facciata e copertura, analizzando produzione elettrica, apporti termici e ottimizzazione d’involucro.",
+            "linkLabel": "Leggi Articolo (DOI)",
+            "url": "https://doi.org/10.1016/j.enbuild.2020.110707"
+          },
+          {
+            "category": "research",
+            "badge": "Energy Reports (Q1)",
+            "year": "2026 · Congiunto",
+            "title": "Impatto dell’Isola di Calore Urbana (UHI) sull’Efficienza Fotovoltaica",
+            "description": "Ricerca congiunta sugli effetti microclimatici urbani sulla temperatura operativa e sul rendimento reale dei pannelli solari in contesti semi-aridi.",
+            "linkLabel": "Leggi Articolo (DOI)",
+            "url": "https://doi.org/10.1016/j.egyr.2026.109044"
+          },
+          {
+            "category": "research",
+            "badge": "Buildings (Q1)",
+            "year": "Studio Congiunto",
+            "title": "Ottimizzazione di Luce Naturale e Ventilazione nell’Involucro Edilizio",
+            "description": "Metodologia computazionale integrata per migliorare simultaneamente illuminazione diurna, comfort visivo e ventilazione naturale.",
+            "linkLabel": "Leggi Articolo (DOI)",
+            "url": "https://doi.org/10.3390/buildings13112840"
+          },
+          {
+            "category": "research",
+            "badge": "Building and Environment (Q1)",
+            "year": "2024",
+            "title": "Ottimizzazione Multi-Obiettivo Energia e Luce Naturale per Scuole",
+            "description": "Quadro di ottimizzazione multi-climatico per l’involucro scolastico, migliorando qualità luminosa e riduzione dei consumi annuali.",
+            "linkLabel": "Leggi Articolo (DOI)",
+            "url": "https://doi.org/10.1016/j.buildenv.2024.111424"
+          },
+          {
+            "category": "research",
+            "badge": "Energy Reports (Q1)",
+            "year": "2026",
+            "title": "Facciate Adattive Biomimetiche per Energia, Luce Naturale e Acqua",
+            "description": "Valutazione integrata di involucri adattivi bio-ispirati per bilanciare protezione solare, autonomia luminosa e gestione idrica in climi semi-aridi.",
+            "linkLabel": "Leggi Articolo (DOI)",
+            "url": "https://doi.org/10.1016/j.egyr.2026.109591"
+          },
+          {
+            "category": "books",
+            "badge": "Volume Co-firmato · Biblioteca Nazionale",
+            "year": "Libro Tecnico",
+            "title": "Review of Passive Design Strategies in Cooling and Heating",
+            "description": "Manuale architettonico dedicato a strategie passive di riscaldamento solare, raffrescamento naturale, inerzia termica e adattamento climatico.",
+            "linkLabel": "Scheda Bibliografica",
+            "url": "http://opac.nlai.ir/opac-prod/bibliographic/8689219"
+          },
+          {
+            "category": "books",
+            "badge": "Traduzione Tecnica · Fisica Edile",
+            "year": "Libro Tecnico",
+            "title": "Computational Fluid Dynamics in Building Design",
+            "description": "Traduzione tecnica inglese-persiano dedicata alle metodologie CFD per ventilazione, flussi termici e ingegneria del vento nell’architettura.",
+            "linkLabel": "Scheda Bibliografica",
+            "url": "http://opac.nlai.ir/opac-prod/bibliographic/8693142"
+          },
+          {
+            "category": "books",
+            "badge": "Collana Tecnica · Tecnologie Immersive",
+            "year": "2 Volumi",
+            "title": "Guide in Sei Fasi alla Progettazione con VR e AR",
+            "description": "Due guide operative sull’uso della Realtà Virtuale e Aumentata nella comunicazione spaziale e nell’efficienza energetica lato utente.",
+            "linkLabel": "Scheda Bibliografica",
+            "url": "http://opac.nlai.ir/opac-prod/bibliographic/8900347"
+          }
+        ]
+      },
+      "founders": {
+        "eyebrow": "04 / I FONDATORI",
+        "title": "Due discipline complementari, un unico studio.",
+        "lead": "ARCLIMA (BPSimulation.ir) è guidato direttamente dai suoi due co-fondatori, unendo progettazione architettonica e BIM, esperienza strutturale, fisica dell’edificio e ricerca climatica tra Alto Adige e contesti internazionali.",
+        "people": [
+          {
+            "id": "hamed",
+            "initials": "HS",
+            "name": "Hamed Sangin",
+            "role": "Co-Fondatore · Prestazioni Edilizie, Microclima Urbano & BIM",
+            "location": "Bolzano, Italia",
+            "bio": "Ricercatore interdisciplinare presso l’Istituto per le Energie Rinnovabili di Eurac Research a Bolzano e iscritto al Master Universitario di II livello in BIM all’Università di Pisa. Laureato magistrale in Ingegneria per l’Ambiente e il Territorio (Politecnico di Torino) e in Architettura Sostenibile (Tehran University of Art), con laurea in Ingegneria Civile.",
+            "highlights": [
+              "Trainee Researcher — Eurac Research (Nature-based Solutions e Microclima Urbano)",
+              "Selected Researcher — Google Antigravity for Science (2026–2027) e OpenAI Academic Researchers",
+              "H-index 9 su Google Scholar · Revisore per oltre 23 riviste internazionali Q1/Q2",
+              "Creatore di BPSimulation Weather File Tools, ChameleonPCM e del dataset ITMY"
+            ],
+            "links": [
+              { "label": "CV Accademico", "url": "https://hamedsangin.cv/" },
+              { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=AbOPpfAAAAAJ&hl=en" },
+              { "label": "LinkedIn", "url": "https://www.linkedin.com/in/hamedsangin" },
+              { "label": "GitHub", "url": "https://github.com/hamedsangin" },
+              { "label": "ORCID", "url": "https://orcid.org/0000-0002-1446-2500" }
+            ]
+          },
+          {
+            "id": "kiana",
+            "initials": "KH",
+            "name": "Kiana Haghighatnejad Chobari",
+            "role": "Co-Fondatrice · Architetto, BIM Designer & Specialista Energia/LCA",
+            "location": "Bolzano, Italia",
+            "bio": "Architectural & BIM Designer presso Studio Sartori Piazzi srl a Bolzano, con precedente esperienza come Structural Designer & Analyst presso MAD Ingegneria srl (Giovo) e Trainee Researcher a Eurac Research. Doppia laurea magistrale in Ingegneria per l’Ambiente e il Territorio (Politecnico di Torino) e Architettura Sostenibile (Tehran University of Art), oltre alla laurea in Architettura.",
+            "highlights": [
+              "Architectural & BIM Designer — Studio Sartori Piazzi srl, Bolzano",
+              "Tesi Magistrale PoliTo su cambiamenti climatici e telerilevamento per la mitigazione UHI a Torino",
+              "Certificata One Click LCA ed EPD · Esperta in Revit, Rhino, Grasshopper ed EnergyPlus",
+              "Autrice su riviste Q1 (Energy & Buildings, Energy Reports, Buildings) e docente BIM/BPS dal 2016"
+            ],
+            "links": [
+              { "label": "LinkedIn", "url": "https://www.linkedin.com/in/kiana-haghighat-nejad-/" },
+              { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=KO6U308AAAAJ&hl=en" },
+              { "label": "ORCID", "url": "https://orcid.org/0000-0002-3742-3539" },
+              { "label": "Tesi PoliTo", "url": "https://webthesis.biblio.polito.it/32612/" }
+            ]
+          }
+        ]
+      },
+      "channels": {
+        "eyebrow": "05 / ECOSISTEMA E CANALI",
+        "title": "Dove pubblichiamo, sviluppiamo e condividiamo.",
+        "lead": "BPSimulation.ir è il punto di incontro tra i nostri servizi professionali, i profili scientifici, gli strumenti open-source e i prossimi canali video e artistici.",
+        "cards": [
+          {
+            "kind": "live",
+            "tag": "Portfolio Accademico",
+            "title": "hamedsangin.cv",
+            "description": "Curriculum accademico completo, elenco integrale delle pubblicazioni Q1, attività di peer-review e CV scaricabile.",
+            "cta": "Visita Portfolio",
+            "url": "https://hamedsangin.cv/"
+          },
+          {
+            "kind": "live",
+            "tag": "Codice Open e Dati Climatici",
+            "title": "GitHub & Food4Rhino",
+            "description": "Repository pubblici tra cui ITMY (74 file EPW), Agent-101 e plugin Grasshopper per simulazione ambientale.",
+            "cta": "Apri GitHub",
+            "url": "https://github.com/hamedsangin"
+          },
+          {
+            "kind": "live",
+            "tag": "Aggiornamenti e Contatti",
+            "title": "Instagram & Telegram",
+            "description": "Appunti di progetto, studi computazionali, disegni architettonici e contatto diretto.",
+            "cta": "@hamed.sangin",
+            "url": "https://www.instagram.com/hamed.sangin/"
+          },
+          {
+            "kind": "soon",
+            "slot": "youtube",
+            "tag": "Video Tutorial · In Arrivo",
+            "title": "Canale YouTube",
+            "description": "Tutorial strutturati su Ladybug Tools, Honeybee, EnergyPlus, flussi BIM e progettazione bioclimatica.",
+            "cta": "Prossimamente",
+            "url": ""
+          },
+          {
+            "kind": "soon",
+            "slot": "art",
+            "tag": "Archivio Visivo · In Arrivo",
+            "title": "Pagina Artistica",
+            "description": "Galleria curata di disegni architettonici, studi di luce, schizzi e ricerche visive personali.",
+            "cta": "Prossimamente",
+            "url": ""
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "06 / DOMANDE FREQUENTI",
+        "title": "Informazioni utili prima di iniziare.",
+        "items": [
+          {
+            "q": "Quali servizi offre ARCLIMA (BPSimulation.ir)?",
+            "a": "Offriamo simulazione delle prestazioni edilizie (energia, luce naturale, comfort termico, CFD e acustica), progettazione e coordinamento BIM (Revit, Rhino, Grasshopper), Life Cycle Assessment (One Click LCA, EPD), analisi BIPV e Nature-based Solutions, oltre a workshop aziendali e consulenza per la ricerca."
+          },
+          {
+            "q": "Collaborate con studi in Italia, in Europa e all’estero?",
+            "a": "Sì. Entrambi i fondatori operano da Bolzano (Alto Adige) e lavorano correntemente in italiano, inglese e persiano, collaborando sia localmente sia da remoto con studi, imprese e università internazionali."
+          },
+          {
+            "q": "Quali software e motori di simulazione utilizzate?",
+            "a": "Utilizziamo motori fisici e piattaforme BIM validati: EnergyPlus, Ladybug Tools, Honeybee, Radiance, DIALux evo, Eddy3D, Butterfly, ODEON, ENVI-met, One Click LCA, SimaPro, Revit, Rhino, Grasshopper, Wallacei, jEPlus, GIS e Python."
+          },
+          {
+            "q": "Dove posso scaricare i plugin Grasshopper e i file climatici ITMY?",
+            "a": "Sono disponibili gratuitamente nella sezione Strumenti e Ricerca: il dataset ITMY (74 file EPW) è pubblicato su GitHub, mentre BPSimulation Weather File Tools e ChameleonPCM sono scaricabili gratuitamente su Food4Rhino."
+          },
+          {
+            "q": "Organizzate corsi personalizzati o tutoring accademico?",
+            "a": "Sì. Progettiamo corsi pratici per studi tecnici (BIM, Revit Insight, Ladybug/Honeybee, EnergyPlus, illuminotecnica) e percorsi di mentoring per tesi, pubblicazioni scientifiche e concorsi come Solar Decathlon."
+          }
+        ]
+      },
+      "contact": {
+        "eyebrow": "07 / CONTATTI",
+        "title": "Hai un edificio, una ricerca o un workshop in programma?",
+        "lead": "Raccontaci in breve il progetto, il contesto climatico o le tempistiche. Rispondiamo direttamente noi fondatori.",
+        "locationLabel": "Sede Operativa",
+        "locationValue": "Bolzano / Bozen, Alto Adige, Italia · Collaborazioni Remote Internazionali",
+        "directLabel": "Canali Diretti",
+        "revealHamed": "Mostra Email di Hamed",
+        "revealKiana": "Mostra Email di Kiana",
+        "copyBtn": "Copia",
+        "copied": "Copiato!",
+        "telegramCta": "Scrivi su Telegram (@sir_architect)",
+        "form": {
+          "heading": "Prepara un Brief di Progetto",
+          "note": "Compone un’email pronta all’invio o ti permette di copiare il brief senza tracciamento.",
+          "nameLabel": "Nome o Studio",
+          "namePlaceholder": "es. Studio Bianchi / Marco Rossi",
+          "topicLabel": "Tipologia di Richiesta",
+          "topics": [
+            "Simulazione Prestazionale (Energia / Luce Naturale / CFD)",
+            "Modellazione BIM e Coordinamento Architettonico",
+            "Life Cycle Assessment (LCA) / BIPV / Microclima Urbano",
+            "Workshop, Formazione o Mentoring Accademico",
+            "Collaborazione di Ricerca / Media / Altro"
+          ],
+          "recipientLabel": "Destinatario",
+          "recipients": [
+            { "id": "both", "label": "Entrambi i Fondatori (Hamed & Kiana)" },
+            { "id": "hamed", "label": "Hamed Sangin (BPS, Microclima, BIM, Strumenti)" },
+            { "id": "kiana", "label": "Kiana Haghighatnejad (Architettura, BIM, LCA, Energia)" }
+          ],
+          "messageLabel": "Descrizione e Tempistiche",
+          "messagePlaceholder": "Tipologia edilizia, località/clima, obiettivi e scadenze...",
+          "submitEmail": "Apri nell’App Email",
+          "copyBrief": "Copia Testo Brief",
+          "copiedMsg": "Brief copiato negli appunti."
+        }
+      },
+      "footer": {
+        "tagline": "Architettura bioclimatica, simulazione prestazionale, BIM e LCA — co-fondato da Hamed Sangin & Kiana Haghighatnejad Chobari.",
+        "rights": "ARCLIMA · BPSimulation.ir",
+        "backToTop": "Torna in alto"
+      }
+    }
+  }
+}
